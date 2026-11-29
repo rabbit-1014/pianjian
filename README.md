@@ -1,33 +1,41 @@
-# 视频助手 · VideoActionAgent
+# 片笺
 
-把 B 站视频链接和你的要求交给视频助手。它读取视频声音，按任务整理笔记、回答问题或生成操作清单。成果可以编辑、追问，也可以下载为 Markdown。
+把 B 站视频整理成你需要的笔记、答案或操作清单。
 
-## 看一条真实任务
+贴一个视频链接，写下你想弄清楚什么，或想把视频里的方法整理成什么。片笺根据视频里的声音内容来做，生成的文档可以接着问、直接改，也可以下载为 Markdown。
 
-给定一段剪映教程，要求把三种加字幕方法整理成能照着做的清单，保留适用条件、操作顺序和原视频时间链接。视频助手选用了步骤提取方法，产出了一份可编辑、可下载的清单。
+[看一份实际成果](examples/jianying-subtitles/output.md) · [从源码运行](docs/run.md)
 
-**[查看真实案例](examples/jianying-subtitles/README.md) · [查看生成的 Markdown](examples/jianying-subtitles/output.md)**
+## 一段剪映教程，一份加字幕清单
 
-## 从源码体验
+同一个视频讲了三种方法。实际提交的任务是把它们整理成一份能照着做的清单，写清各自适合什么情况，并给关键步骤附上视频时间。
 
-开发环境使用 Windows、PowerShell 7、Python 3.12、Node.js 和 pnpm。[运行说明](docs/run.md)
+| 手头的情况 | 清单里的做法 |
+| --- | --- |
+| 只需要加几条字幕 | 手动新建文本 |
+| 视频较长，想先出一版字幕 | 自动识别，再检查错字 |
+| 已经准备好一份文字稿 | 用文稿匹配，再检查断句 |
 
-想验证工作流程，可以在仓库根目录运行下列命令。脚本会安装依赖、构建阅读器，并用固定的音频转写和模型响应运行真实任务接口，验证生成、编辑、追问和下载。验证过程无需模型密钥。
+实际下载的文档还列出了每种方法的操作顺序和四处视频时间链接。[原视频、任务要求和生成结果](examples/jianying-subtitles/README.md)
+
+## 用在别的视频上
+
+- **读懂一段讲解。** 让片笺梳理核心观点，或者专门回答你卡住的那个问题。
+- **把教程留成步骤。** 按自己的用途整理适用条件、操作顺序和关键提醒。上面的剪映清单就是一份实跑结果。
+- **沿着同一条视频接着问。** 打开已保存的成果，可以复用已经转写的文字继续提问，也可以改正文、下载成稿。
+
+## 试一试
+
+用 Windows 源码环境跑一次完整演示。脚本安装依赖、构建阅读器，用固定的转写和模型回复验证提交、生成、编辑、追问和下载。无需模型密钥。
 
 ```powershell
 pwsh -File scripts/verify-demo.ps1
 ```
 
-处理实际视频时，在本机工作台配置自己的 DeepSeek 密钥，并提供硅基流动转写凭据及 FFmpeg。模型费用按各自服务的账户和实际用量结算。[运行说明](docs/run.md)
+处理新视频时，在本机工作台使用你自己的 DeepSeek 和硅基流动凭据。环境要求和启动命令见运行说明。[运行说明](docs/run.md)
 
-## 工程结构
+## 它怎么做
 
-| 模块 | 位置 |
-|---|---|
-| B 站音频获取、来源校验和云转写 | [`desktop/backend/app/video_action_agent`](desktop/backend/app/video_action_agent) |
-| 任务处理、生成及连续工作 | [`desktop/backend/app/purpose_app.py`](desktop/backend/app/purpose_app.py) |
-| 系统方法与按任务选择的内容 Skill | [`video_methods`](desktop/backend/app/video_methods) · [`task_skills`](desktop/backend/app/task_skills) |
-| 阅读、编辑和下载 | [`desktop/reader-src`](desktop/reader-src) |
-| Windows 应用与桌宠宿主 | [`desktop/electron`](desktop/electron) · [`desktop/renderer`](desktop/renderer) |
+先获取 B 站视频音频并转写，再结合这次的要求选择适合的方法。比如用户要一份能照着做的清单，系统可以选用步骤提取方法。转写和成果保存后，可以围绕同一来源继续处理。[视频与转写](desktop/backend/app/video_action_agent) · [任务流程](desktop/backend/app/purpose_app.py) · [内容方法](desktop/backend/app/task_skills) · [阅读器](desktop/reader-src)
 
-本仓库是 0.1.7 源码首发。当前真实任务使用视频声音转写进行处理，用户资料保存在本机。项目代码采用 [GPL-3.0-or-later](LICENSE)。BiliNote、Claude Pet、第三方方法及依赖的原有许可和来源说明随相应源码保留。[第三方声明](desktop/THIRD_PARTY_NOTICES.md)
+项目代码采用 GPL-3.0-or-later。BiliNote、Claude Pet 和第三方组件的许可随对应源码保留。[许可证](LICENSE) · [第三方声明](desktop/THIRD_PARTY_NOTICES.md)
