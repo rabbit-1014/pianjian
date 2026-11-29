@@ -1,7 +1,7 @@
 {
   "name": "video-action-agent",
-  "productName": "VideoActionAgent",
-  "version": "0.1.7",
+  "productName": "片笺",
+  "version": "0.1.8",
   "private": true,
   "description": "Personal local video task workbench",
   "author": "VideoActionAgent contributors",

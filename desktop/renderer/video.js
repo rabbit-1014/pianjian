@@ -7,7 +7,7 @@ const isPanel = new URLSearchParams(window.location.search).get('panel') === '1'
 document.body.dataset.view = isPanel ? 'panel' : 'pet';
 $('pet-view').hidden = isPanel;
 $('panel-view').hidden = !isPanel;
-document.title = isPanel ? '视频助手 · 新建任务' : '视频助手桌宠';
+document.title = isPanel ? '片笺 · 新建任务' : '片笺桌宠';
 const api = window.videoAssistant;
 const animations = { idle:STATE_IDLE, read:TOOL_STATES.Read, write:TOOL_STATES.Write, success:STATE_SUCCESS, error:STATE_ERROR, notification:STATE_NOTIFICATION };
 const nativeCommands = new Set(['show_panel', 'hide_panel', 'mark_seen', 'panel_height', 'pet_height', 'begin_drag', 'drag_pet', 'end_drag', 'pet_hit', 'quit']);

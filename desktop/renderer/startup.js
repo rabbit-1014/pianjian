@@ -11,7 +11,7 @@ if (code) {
     backend_invalid_url: '本机工作台返回了无效地址。请重新安装完整版本。',
     backend_invalid_readiness: '本机工作台启动信息异常。请重新安装完整版本。',
   };
-  document.getElementById('title').textContent = '视频助手未能就绪';
+  document.getElementById('title').textContent = '片笺未能就绪';
   document.getElementById('detail').textContent = messages[code] || messages.backend_start_failed;
   document.getElementById('help').textContent = '已保存的资料保留在个人应用目录。重新打开应用不会自动重发任务。';
 }

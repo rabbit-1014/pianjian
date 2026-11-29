@@ -1,5 +1,5 @@
 'use strict';
-// Electron window protections and licensed icon are carried forward from the existing companion.
+const fs = require('node:fs');
 const path = require('node:path');
 const lifecycle = require('./backend-lifecycle.cjs');
 
@@ -69,7 +69,7 @@ function createDesktopHost(electron, backend = lifecycle) {
 
   function createWorkbench(show) {
     const window = new BrowserWindow({
-      title: '视频助手', width: 1180, height: 820, minWidth: 760, minHeight: 560,
+      title: '片笺', width: 1180, height: 820, minWidth: 760, minHeight: 560,
       show, autoHideMenuBar: true, icon: path.join(__dirname, '..', 'build', 'icon.png'),
       webPreferences: { contextIsolation: true, nodeIntegration: false, sandbox: true, partition: 'video-assistant-workbench',
         preload:path.join(__dirname,'main-preload.cjs') },
@@ -105,7 +105,12 @@ function createDesktopHost(electron, backend = lifecycle) {
     });
     return window;
   }
-  app.setName('VideoActionAgent');
+  const dataArgument = process.argv.find(value => value.startsWith('--user-data-dir='));
+  const dataDirectory = dataArgument ? path.resolve(dataArgument.slice('--user-data-dir='.length))
+    : path.join(app.getPath('appData'), 'VideoActionAgent');
+  fs.mkdirSync(dataDirectory, { recursive:true });
+  app.setName('片笺');
+  app.setPath('userData', dataDirectory);
   app.setAppUserModelId('local.video.action.agent');
   if (!app.requestSingleInstanceLock()) { app.quit(); return; }
   app.on('second-instance', (_event, args) => {

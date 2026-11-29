@@ -50,6 +50,7 @@ for (const result of [...(Array.isArray(bundle) ? bundle : [bundle]), ...(Array.
   }
 }
 const output=path.resolve(root,'../reader')
+fs.copyFileSync(path.join(root,'../build/icon.png'),path.join(output,'app-icon.png'))
 for (const [key,entry] of dependencies) {
   const relative=path.join('licenses',key.replaceAll('/','_'))
   for (const filename of fs.readdirSync(entry.source)) {

@@ -157,7 +157,7 @@ function createCompanion({ app, BrowserWindow, ipcMain, Menu, Tray, nativeImage,
   }
 
   function makePanel() {
-    const window = new BrowserWindow({ title: '视频助手 · 新任务', width:360,height:composerHeight,
+    const window = new BrowserWindow({ title: '片笺 · 新任务', width:360,height:composerHeight,
       frame:false,transparent:true,alwaysOnTop:true,skipTaskbar:true,resizable:false,useContentSize:true,
       show:false,autoHideMenuBar:true,webPreferences:preferences });
     panel = window;
@@ -188,7 +188,7 @@ function createCompanion({ app, BrowserWindow, ipcMain, Menu, Tray, nativeImage,
         initialPosition=dragPosition({...petSize},saved,area);
       }
     } catch { /* First run or malformed local coordinates: use the reachable default. */ }
-    pet = new BrowserWindow({ title: '视频助手桌宠', ...petSize,
+    pet = new BrowserWindow({ title: '片笺桌宠', ...petSize,
       ...initialPosition,
       frame: false, transparent: true, alwaysOnTop: true, skipTaskbar: true, resizable: false,useContentSize:true,
       show: false, webPreferences: preferences });
@@ -206,13 +206,13 @@ function createCompanion({ app, BrowserWindow, ipcMain, Menu, Tray, nativeImage,
         try{if(latest.task)await enqueue('new_task');await showPanel();}catch{revealActivity();}
       } },
       { label: '查看当前任务', click:revealActivity },
-      { label: '打开视频助手', click: () => enqueue('open_platform').catch(revealActivity) },
+      { label: '打开片笺', click: () => enqueue('open_platform').catch(revealActivity) },
       { type: 'separator' },
       { label: '隐藏／显示桌宠', click: () => pet.isVisible() ? hide() : show() },
-      { label: '退出视频助手', click: () => app.quit() },
+      { label: '退出片笺', click: () => app.quit() },
     ]);
     const icon = nativeImage.createFromPath(path.join(ROOT, 'build', 'icon.png'));
-    if (!backgroundCheck && !icon.isEmpty()) { tray = new Tray(icon); tray.setToolTip('视频助手桌宠'); tray.setContextMenu(menu); tray.on('click', show); }
+    if (!backgroundCheck && !icon.isEmpty()) { tray = new Tray(icon); tray.setToolTip('片笺桌宠'); tray.setContextMenu(menu); tray.on('click', show); }
     pet.webContents.on('context-menu', () => menu.popup({ window: pet }));
   }
 

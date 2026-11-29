@@ -30,9 +30,9 @@ VideoActionAgent-authored application and adapter code is distributed under GPL-
 
 The installed `resources/ffmpeg/third-party/SOURCE-INDEX.md` identifies the same-release source attachments for the fixed BtbN LGPL media executable and its dependency-source materials, the exact bilibili-api-python source release, and the separate recognition-model terms. `resources/reader/notices-supplement/` retains additional fixed-release reader notices. For two published MIT packages that omitted a separate historical full-text file, the original package metadata/README is preserved and a clearly labelled distributor supplement supplies the standard MIT permission text; it does not claim a recovered historical file. SenseVoice weights are subject to their retained FunASR model agreement and are not relabelled MIT or GPL.
 
-## Full Claude Pet license for redistributed application icons
+## Full Claude Pet license for the reused companion sources
 
-The application icons retain this complete original license. Electron runtime license files are at the distribution root; reader, Python, recognition models and FFmpeg carry their notices with their respective resources.
+The companion source retains this complete original license. The 片笺 application icon is provided separately at `build/icon.png` and `build/icon.ico`. Electron runtime license files are at the distribution root; reader, Python, recognition models and FFmpeg carry their notices with their respective resources.
 
 MIT License
 

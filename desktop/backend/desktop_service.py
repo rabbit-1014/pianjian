@@ -18,7 +18,7 @@ os.environ['PYTHONDONTWRITEBYTECODE']='1'
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 
 from fastapi import FastAPI, Request
-from fastapi.responses import HTMLResponse, JSONResponse, FileResponse
+from fastapi.responses import HTMLResponse, JSONResponse, FileResponse, Response
 from fastapi.staticfiles import StaticFiles
 
 from desktop_config import ModelSettings, SettingsError, SpeechSettings
@@ -60,7 +60,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 
 
 def page(body, script=''):
-    return '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>视频助手</title><style>'+STYLE+'</style></head><body><header class="app-header">视频助手</header><main>'+body+'</main><script>'+script+'</script></body></html>'
+    return '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>片笺</title><link rel="icon" href="/app-icon.png" type="image/png"><style>'+STYLE+'</style></head><body><header class="app-header">片笺</header><main>'+body+'</main><script>'+script+'</script></body></html>'
 
 
 def _relay_endpoint(value):
@@ -299,12 +299,19 @@ document.addEventListener('click',e=>{if(!e.target.closest('main'))location.href
         finally:
             with lock:state['migrating']=False
 
+    @app.get('/app-icon.png')
+    def app_icon():
+        icon = reader_dir / 'app-icon.png'
+        if icon.is_file():
+            return FileResponse(icon, media_type='image/png')
+        return Response(status_code=404)
+
     @app.get('/')
     @app.get('/purpose.html')
     def index():
         with lock:
             if state['restart_required']:
-                return HTMLResponse(page('<h1>资料已导入</h1><p>请关闭并重新打开视频助手，查看已保存内容。</p>'))
+                return HTMLResponse(page('<h1>资料已导入</h1><p>请关闭并重新打开片笺，查看已保存内容。</p>'))
         try:
             configured=settings.configured()
         except SettingsError:
@@ -321,7 +328,7 @@ document.addEventListener('click',e=>{if(!e.target.closest('main'))location.href
             response.headers['Cache-Control']='no-store'
             return response
         if error:
-            response=HTMLResponse(page('<h1>启动失败</h1><p>请关闭并重新打开视频助手。</p>'),status_code=503)
+            response=HTMLResponse(page('<h1>启动失败</h1><p>请关闭并重新打开片笺。</p>'),status_code=503)
         else:
             response=HTMLResponse(page('<h1>正在准备工作台</h1><p>首次打开需要加载本地组件，请稍候。尚未提交任务或调用模型。</p>',
                 'setTimeout(()=>location.reload(),1200);'))

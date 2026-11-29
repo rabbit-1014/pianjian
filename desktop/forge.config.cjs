@@ -10,7 +10,9 @@ module.exports = {
   outDir:path.join(releaseRoot,'out'),
   packagerConfig: {
     asar: true,
+    name: 'VideoActionAgent',
     executableName: 'VideoActionAgent',
+    win32metadata: { ProductName: '片笺', FileDescription: '片笺' },
     icon: path.join(__dirname, 'build', 'icon.ico'),
     derefSymlinks:true,
     tmpdir:path.join(releaseRoot,'temp'),
@@ -25,7 +27,7 @@ module.exports = {
     }],
   },
   makers: [{ name: '@electron-forge/maker-squirrel', config: {
-    name: 'VideoActionAgent', setupExe: 'VideoActionAgent-Setup.exe', noMsi: true,
+    name: 'VideoActionAgent', setupExe: 'Pianjian-Setup.exe', noMsi: true,
     vendorDirectory:path.join(releaseRoot,'tools/squirrel-vendor-nuget-6.14.0'),
     setupIcon:path.join(__dirname,'build','icon.ico'),
   } }],

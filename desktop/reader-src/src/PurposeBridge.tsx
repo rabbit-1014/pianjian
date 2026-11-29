@@ -53,7 +53,7 @@ function errorMessage(cause: unknown, fallback: string) {
     platform_reconciliation_unconfirmed: '原处理结果仍未确认，请重查状态。',
     platform_reconciliation_not_available: '当前记录暂时无法继续检查，请保留原记录。',
     platform_artifacts_changed: '文件校验未通过，暂时无法下载，请保留原记录。',
-    local_session_required: '本机连接尚未建立或已失效。请从启动入口重新打开视频助手；已有内容会保留。',
+    local_session_required: '本机连接尚未建立或已失效。请从启动入口重新打开片笺；已有内容会保留。',
     model_outcome_unknown: '暂未取得模型响应。',
     model_failed_or_unknown: '本次内容未生成。',
     native_failed_or_unconfirmed: '上一次处理未完成。',
@@ -103,7 +103,7 @@ function errorMessage(cause: unknown, fallback: string) {
     const code = (cause as Error & {code?: string}).code || cause.message
     if (messages[code]) return messages[code]
     if (cause instanceof TypeError && /fetch|network/i.test(cause.message)) {
-      return '暂时无法连接本机服务。请从启动入口打开视频助手，再检查连接。'
+      return '暂时无法连接本机服务。请从启动入口打开片笺，再检查连接。'
     }
     if (/[\u3400-\u9fff]/.test(cause.message)) return cause.message
   }
@@ -835,7 +835,7 @@ function PurposeBridge() {
   }
   return <div className="vaa-app">
     <Toaster/>
-    <header ref={topRef} className="vaa-topbar"><div className="vaa-brand-row"><button type="button" className="vaa-secondary vaa-nav-toggle" aria-label="打开我的内容" aria-expanded={navOpen} onClick={() => {setEditorOpen(false); setConversationOpen(false); setNavOpen(true)}}><Menu size={18}/></button><h1 className="vaa-brand">视频助手</h1></div><div className="vaa-brand-row">{desktop?.openCompanion && <button type="button" className="vaa-secondary" onClick={() => desktop.openCompanion?.().catch(() => setError('没能打开桌宠，请再试一次。'))}>桌宠</button>}<a className="vaa-secondary" href="/desktop/settings" onClick={rememberDraft}>设置</a></div></header>
+    <header ref={topRef} className="vaa-topbar"><div className="vaa-brand-row"><button type="button" className="vaa-secondary vaa-nav-toggle" aria-label="打开我的内容" aria-expanded={navOpen} onClick={() => {setEditorOpen(false); setConversationOpen(false); setNavOpen(true)}}><Menu size={18}/></button><h1 className="vaa-brand">片笺</h1></div><div className="vaa-brand-row">{desktop?.openCompanion && <button type="button" className="vaa-secondary" onClick={() => desktop.openCompanion?.().catch(() => setError('没能打开桌宠，请再试一次。'))}>桌宠</button>}<a className="vaa-secondary" href="/desktop/settings" onClick={rememberDraft}>设置</a></div></header>
     <div className="vaa-layout">
       {navOpen && viewport < 1000 && <div className="vaa-backdrop" onClick={() => setNavOpen(false)}/>}
       <aside ref={navRef} className={'vaa-sidebar' + (navOpen ? ' is-open' : '')} aria-label="我的内容" role={viewport < 1000 ? 'dialog' : undefined} aria-modal={viewport < 1000 && navOpen ? true : undefined} inert={viewport < 1000 && !navOpen}>
@@ -855,7 +855,7 @@ function PurposeBridge() {
         })}</nav>}
       </aside>
       <main ref={mainRef} className="vaa-main">
-        {!connected ? <section className="vaa-card vaa-empty" aria-label="连接视频助手"><h2>连接尚未建立</h2><p role="status">{error || '正在检查本机连接…'}</p><button type="button" className="vaa-secondary" onClick={() => void retryConnection()}>重新检查连接</button></section> : <>
+        {!connected ? <section className="vaa-card vaa-empty" aria-label="连接片笺"><h2>连接尚未建立</h2><p role="status">{error || '正在检查本机连接…'}</p><button type="button" className="vaa-secondary" onClick={() => void retryConnection()}>重新检查连接</button></section> : <>
           {runtimeBlocked && <p role="status" className="vaa-message is-warning">{runtimeHint} <button type="button" className="vaa-secondary" disabled={checkingRuntime} onClick={() => void checkPlatformConnection()}>{checkingRuntime ? '正在检查…' : '重查连接'}</button></p>}
           {error && <p role="alert" className="vaa-message is-error">{error} <button type="button" className="vaa-secondary" disabled={refreshing} onClick={() => void recheckStatus()}>刷新状态</button></p>}
           {pendingId && (view.kind !== 'task' || view.id !== pendingId) && <p className="vaa-message is-warning" role="status">有一项提交正在确认中。<button type="button" className="vaa-secondary" onClick={() => changeView({kind: 'task', id: pendingId})}>查看这次提交</button></p>}
