@@ -1,0 +1,24 @@
+{
+  "name": "video-action-agent",
+  "productName": "VideoActionAgent",
+  "version": "0.1.7",
+  "private": true,
+  "description": "Personal local video task workbench",
+  "author": "VideoActionAgent contributors",
+  "license": "GPL-3.0-or-later",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "start": "electron-forge start",
+    "test": "node --test tests/*.test.cjs",
+    "check:resources": "node build/check-resources.cjs",
+    "package": "node build/run-forge.cjs package",
+    "make": "node build/run-nsis.cjs",
+    "make:squirrel": "node build/run-forge.cjs make"
+  },
+  "dependencies": { "electron-squirrel-startup": "1.0.1" },
+  "devDependencies": {
+    "@electron-forge/cli": "8.0.1",
+    "@electron-forge/maker-squirrel": "8.0.1",
+    "electron": "45.1.0"
+  }
+}

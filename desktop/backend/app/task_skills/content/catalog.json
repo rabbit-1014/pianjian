@@ -1,0 +1,140 @@
+{
+  "human-writing": {
+    "description": "中文内容创作与编辑的专业能力：自然叙事、细节、场景、节奏、段落组织、立场与受众，适用于文章、故事、演讲、口播和分享。",
+    "references": [
+      "references/formats.md",
+      "references/reality.md"
+    ]
+  },
+  "technical-documentation": {
+    "description": "技术文档的专业表达与规范：读者任务、环境与前置条件、可信操作、术语和检查结果。用于理解、重构与表达技术内容，产生可执行的教程、说明或交接材料。",
+    "references": [
+      "references/document-types.md",
+      "references/procedures-and-code.md"
+    ]
+  },
+  "causal-inference": {
+    "description": "因果推断专业方法：比较、混杂因素、反事实、自然实验和因果识别。用于解读事件、观察研究、政策和行为结果是否有可信的因果解释，补足适用条件及替代解释。",
+    "references": []
+  },
+  "ljg-relationship": {
+    "description": "人际关系的结构分析：交换、权力、边界、阶段与叙事。用于观察关系中的互动变化、分工、冲突和表面行为的结构机制，并提供有针对性的沟通思路。",
+    "references": []
+  },
+  "close-reading": {
+    "description": "文学与语言细读：措辞、句式、重复、转折、节奏、叙述视角及修辞的意义和表达效果。用于理解作品与讲述的艺术性，帮助改写和创作时获得具体表达技法。",
+    "references": []
+  },
+  "humanizer-zh": {
+    "description": "中文语言表达与文字润色，改善自然程度、节奏和措辞，结合用户与受众保留作者声音、事实和确定程度。",
+    "references": []
+  },
+  "historian": {
+    "description": "史学专业视角：时代语境、史料的生产与留存、来源立场、历史因果和阶段划分。适合历史叙述、制度变迁、古今类比及历史人物与事件的解读；提供背景、解释及可追溯的史料判断。",
+    "references": [],
+    "optional_references": {
+      "references/vocabulary.md": "史学术语与辨析",
+      "references/red-flags.md": "史料与解释的常见误读",
+      "references/artifacts.md": "原始来源比对和历史研究实例"
+    },
+    "guidance": "用历史处境、资料立场、时间顺序和不同解释补足用户所要的见解。已有材料能支持的内容直接讲清，不把参考书目当成已经查到某个历史事实；没有原件时给出可核验的线索。",
+    "source": "https://github.com/wonsukchoi/domain-experts/tree/fd9c16ef0e821ddc492e213e979a44f9526b0cf3/roles/historian",
+    "upstream_maturity": "draft"
+  },
+  "sociologist": {
+    "description": "社会学专业视角：社会结构、阶层与流动、制度、社会类别选择、群体规范、代际差异和社会网络。适合解释社会现象背后的结构与生活机制，也能把个人经历放回群体和制度环境。",
+    "references": [],
+    "optional_references": {
+      "references/vocabulary.md": "社会学概念、分析层次与术语",
+      "references/playbook.md": "定性与定量材料综合的实例",
+      "references/red-flags.md": "社会研究的推断边界和偏差"
+    },
+    "guidance": "优先提供个体、关系、群体和制度层面相互联系的解释，具体说明资源、规则或环境如何改变行为选择。把不同群体、代际与具体个人的处境分别考虑；不要把统计群体标签当成个人的性格判定。",
+    "source": "https://github.com/wonsukchoi/domain-experts/tree/fd9c16ef0e821ddc492e213e979a44f9526b0cf3/roles/sociologist",
+    "upstream_maturity": "draft"
+  },
+  "economist": {
+    "description": "经济学专业视角：需求弹性、激励与约束、分配效应、边际改变、成本收益以及经济显著性。适合从不同参与者的处境分析经济现象、价格、资源配置和政策的实际影响。",
+    "references": [],
+    "optional_references": {
+      "references/vocabulary.md": "经济计量、弹性和经济判断术语",
+      "references/artifacts.md": "弹性、成本收益及政策评估实例",
+      "references/red-flags.md": "经济数据解释和估计偏误"
+    },
+    "guidance": "把经济机制连回素材里的参与者、交易条件、激励和资源分配。材料支持时说明价格、数量和谁获益谁承担成本怎样变化；数据不足时用清楚的条件和方向性推理。不要声称已经估算或回归了不存在的数据。",
+    "source": "https://github.com/wonsukchoi/domain-experts/tree/fd9c16ef0e821ddc492e213e979a44f9526b0cf3/roles/economist",
+    "upstream_maturity": "draft"
+  },
+  "geographer": {
+    "description": "地理学与空间统计：空间尺度、人口与地区分布、空间相关、统计区划、密度、地图分类与投影。适合解读城市地域差异、资源分布、交通及空间数据中看似显著的现象。",
+    "references": [],
+    "optional_references": {
+      "references/vocabulary.md": "空间统计和地理概念",
+      "references/playbook.md": "空间聚集及尺度改变的实例",
+      "references/red-flags.md": "地理数据、地图和空间推断误读"
+    },
+    "guidance": "根据实际材料解释地区、尺度、密度和空间联系如何影响观察到的现象。只有提供地图或数据才讨论确切空间模式和统计估计，正确运用地理术语与比较单位。",
+    "source": "https://github.com/wonsukchoi/domain-experts/tree/fd9c16ef0e821ddc492e213e979a44f9526b0cf3/roles/geographer",
+    "upstream_maturity": "draft"
+  },
+  "scientific-critical-thinking": {
+    "description": "科学证据专业视角：实验与观察研究、测量、研究偏倚、效应大小、统计解读和证据层级。适合解读科普材料、论文观点、研究发现以及不同证据究竟支持怎样的科学结论。",
+    "references": [],
+    "optional_references": {
+      "references/scientific_method.md": "科学方法与证据评价",
+      "references/evidence_hierarchy.md": "证据分级与研究类型",
+      "references/common_biases.md": "研究中常见偏差",
+      "references/statistical_pitfalls.md": "统计数据与显著性误读",
+      "references/core_capabilities.md": "科学证据评估的综合资料",
+      "references/review_sources.md": "证据评价方法及来源",
+      "references/logical_fallacies.md": "科学论证错误",
+      "references/experimental_design.md": "研究设计基本方法"
+    },
+    "guidance": "用专业证据评估增强科学解释，区分讲者给出的证据、从材料可推出的意义和还缺的研究信息。重点说明结论在什么条件下成立以及有多大实际意义。不声称完成未做的统计或文献检索。",
+    "source": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/c21d13b3cc2894680229ba9959a53281acb9200e/skills/scientific-critical-thinking"
+  },
+  "unit-economics": {
+    "description": "单位经济模型的专业知识：获客成本、贡献毛利、客户终身贡献、回收期和留存。用于理解企业何以赚钱、商业策略为什么可能造成增长却亏损，解读课程、创业分享、商业案例或测算。",
+    "references": [],
+    "optional_references": {},
+    "guidance": "从一个订单或客户的收入与增量成本出发，解释获客、留存、现金回收如何影响商业判断。用真实给出的数字或明确的算式；行业经验区间只用作比较线索。",
+    "source": "https://github.com/SkillMedev/skills/tree/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/unit-economics"
+  },
+  "market-sizing": {
+    "description": "市场需求与规模判断：可服务人群、市场容量、购买频次、单价、供给约束、覆盖比例、自下而上和自上而下估算。帮助理解行业机会和市场规模的真实来源。",
+    "references": [],
+    "optional_references": {},
+    "guidance": "讲透市场机会由谁、什么需求和什么支付能力构成。材料只有观点时说明决定市场规模的关键变量与可验证的比较；不要把假设人数当成事实。",
+    "source": "https://github.com/SkillMedev/skills/tree/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/market-sizing"
+  },
+  "pricing-strategy": {
+    "description": "定价专业方法：客户价值、替代方案、支付意愿、成本底线、不同收费结构与价格测试。适合解释定价现象、服务或产品收费、商业案例的价格决策。",
+    "references": [],
+    "optional_references": {},
+    "guidance": "结合用户的目的和素材，分析价格为什么成立、客户可替代方案、成本与价值。只在用户实际需要方案时给定价结构和可操作的验证方式。",
+    "source": "https://github.com/SkillMedev/skills/tree/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/pricing-strategy"
+  },
+  "marketing-psychology": {
+    "description": "消费心理与行为科学知识：参照点、损失厌恶、社会认同、默认选项、心理账户、从众、认知负荷、决策摩擦等具体机制。适合解释购买、消费决策、传播与产品体验，也可用来识别不诚实的说服方式。",
+    "references": [],
+    "optional_references": {},
+    "guidance": "从相关行为科学概念中找真正解释素材的机制，具体说明认知、行为和环境之间的联系，以真实信息和平等自愿的选择为准。避免把所有行为都套进认知偏差或给普通心理问题做诊断，不编造用户评价和紧迫性。",
+    "source": "https://github.com/coreyhaines31/marketingskills/tree/8fd2fcade2fd6629026e9dfe6d133b55b36968b9/skills/marketing-psychology"
+  },
+  "negotiation": {
+    "description": "日常工作、交易和人际协商的专业沟通：镜像、复述、情绪标签、校准式问题、退出选择、利益和谈判条件。适合分析交流如何影响合作、如何设计尊重对方的具体沟通表达以及价格与条件协商。",
+    "references": [
+      "references/techniques.md"
+    ],
+    "optional_references": {},
+    "guidance": "运用适合正常协商的倾听及提问技巧、双方利益和可接受的替代方案，给出对用户有自然实际帮助的表达或分析。无需输出诊断分数或固定谈判流程。",
+    "source": "https://github.com/wondelai/skills/tree/c37678106e63ef1c5472d848fb3d8b8c5b33fafe/negotiation"
+  },
+  "joke-engineering": {
+    "description": "专业幽默创作与分析：预期和转折、视角错位、反差、节奏、信息压缩、递进、铺垫回收。适合让说明和文案更机智、写有感染力的轻松表达，或解释一处幽默效果为何成立。",
+    "references": [],
+    "optional_references": {},
+    "guidance": "从适合当前素材与读者的幽默手法出发，按用户请求交付自然的成品或具体分析。保持来源人物与事实，给笑点留空间；无需另存诊断文件、打分或把分析摊在成品正文。",
+    "source": "https://github.com/jwynia/agent-skills/tree/e02ec7e226a6e4f8419fd3b88a1d8e472d421b32/skills/creative/humor/joke-engineering"
+  }
+}

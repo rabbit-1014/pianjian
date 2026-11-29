@@ -1,0 +1,42 @@
+Reader dependency notice supplement — fixed installed releases
+Keep alongside existing reader LICENSE, THIRD_PARTY_NOTICES.txt and licenses directory.
+35 package copyright/license texts recovered; 2 package full original texts unresolved.
+See manifest.json for exact versions, source URLs, hashes and binding caveats.
+
+@radix-ui/react-compose-refs@1.1.2: licenses/0e80a2d229d2fd4f-MIT.txt
+hast-util-to-string@2.0.0: licenses/8bcb6db133b417da-MIT.txt
+@radix-ui/react-use-layout-effect@1.1.1: licenses/0e80a2d229d2fd4f-MIT.txt
+@radix-ui/react-context@1.1.2: licenses/0e80a2d229d2fd4f-MIT.txt
+@radix-ui/react-use-callback-ref@1.1.1: licenses/0e80a2d229d2fd4f-MIT.txt
+@radix-ui/react-direction@1.1.1: licenses/0e80a2d229d2fd4f-MIT.txt
+@radix-ui/number@1.1.1: licenses/0e80a2d229d2fd4f-MIT.txt
+@radix-ui/react-use-escape-keydown@1.1.1: licenses/0e80a2d229d2fd4f-MIT.txt
+@radix-ui/react-id@1.1.1: licenses/0e80a2d229d2fd4f-MIT.txt
+@radix-ui/react-use-size@1.1.1: licenses/0e80a2d229d2fd4f-MIT.txt
+@radix-ui/react-use-previous@1.1.1: licenses/0e80a2d229d2fd4f-MIT.txt
+react-remove-scroll-bar@2.3.8: UNRESOLVED — Exact npm gitHead b3b1287aad81def2e2ae707274b74531b61ddbaf not available at declared repository (404 raw/422 tree). Official package history/tags top release 2.3.7. Exact tarball has MIT declaration but no complete copyright/license. Did not substitute floating/latest or 2.3.7 license.
+@ant-design/icons-svg@4.4.2: licenses/5d367fb0a0734057-MIT.txt
+micromark-util-chunked@1.1.0: licenses/536804b3adbff17d-MIT.txt
+micromark-util-combine-extensions@1.1.0: licenses/536804b3adbff17d-MIT.txt
+micromark-util-character@1.2.0: licenses/536804b3adbff17d-MIT.txt
+micromark-factory-space@1.1.0: licenses/536804b3adbff17d-MIT.txt
+micromark@3.2.0: licenses/536804b3adbff17d-MIT.txt
+micromark-util-classify-character@1.1.0: licenses/536804b3adbff17d-MIT.txt
+micromark-util-resolve-all@1.1.0: licenses/536804b3adbff17d-MIT.txt
+micromark-core-commonmark@1.1.0: licenses/536804b3adbff17d-MIT.txt
+micromark-util-subtokenize@1.1.0: licenses/536804b3adbff17d-MIT.txt
+micromark-factory-destination@1.1.0: licenses/536804b3adbff17d-MIT.txt
+micromark-factory-label@1.1.0: licenses/536804b3adbff17d-MIT.txt
+micromark-factory-title@1.1.0: licenses/536804b3adbff17d-MIT.txt
+micromark-factory-whitespace@1.1.0: licenses/536804b3adbff17d-MIT.txt
+micromark-util-normalize-identifier@1.1.0: licenses/536804b3adbff17d-MIT.txt
+micromark-util-html-tag-name@1.2.0: licenses/536804b3adbff17d-MIT.txt
+micromark-util-decode-numeric-character-reference@1.1.0: licenses/536804b3adbff17d-MIT.txt
+micromark-util-decode-string@1.1.0: licenses/536804b3adbff17d-MIT.txt
+micromark-util-encode@1.1.0: licenses/536804b3adbff17d-MIT.txt
+micromark-util-sanitize-uri@1.2.0: licenses/536804b3adbff17d-MIT.txt
+inline-style-parser@0.1.1: licenses/395c95f20598da65-MIT.txt
+format@0.2.2: UNRESOLVED — Exact 0.2.2 gitHead has no license file; published README preserves Copyright 2010 - 2014 Sami Samhuri, source format.js preserves 2010 - 2013. Historical sjs.mit-license.org now renders Copyright 2026; retained as evidence only, not substituted as original fixed-release text.
+remark-math@5.1.1: licenses/cb992262f361a535-MIT.txt
+rehype-katex@6.0.3: licenses/cb992262f361a535-MIT.txt
+punycode.js@2.3.1: licenses/483acb265f182907-MIT.txt

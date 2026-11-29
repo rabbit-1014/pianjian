@@ -1,0 +1,116 @@
+{
+  "python": "3.12",
+  "platform": "win32-x64",
+  "uses": [
+    "FastAPI service and Uvicorn loopback server",
+    "BiliNote native SQLite/FastAPI, image attachments, OpenAI and request adapters",
+    "HTTPX SiliconFlow audio transport and existing HTTP/SOCKS proxy handling"
+  ],
+  "distributions": {
+    "annotated_doc-0.0.4.dist-info": [
+      "annotated_doc"
+    ],
+    "annotated_types-0.7.0.dist-info": [
+      "annotated_types"
+    ],
+    "anyio-4.13.0.dist-info": [
+      "anyio"
+    ],
+    "blinker-1.9.0.dist-info": [
+      "blinker"
+    ],
+    "certifi-2026.4.22.dist-info": [
+      "certifi"
+    ],
+    "charset_normalizer-3.4.7.dist-info": [
+      "81d243bd2c585b0f4821__mypyc.cp312-win_amd64.pyd",
+      "charset_normalizer"
+    ],
+    "click-8.3.3.dist-info": [
+      "click"
+    ],
+    "colorama-0.4.6.dist-info": [
+      "colorama"
+    ],
+    "defusedxml-0.7.1.dist-info": [
+      "defusedxml"
+    ],
+    "distro-1.9.0.dist-info": [
+      "distro"
+    ],
+    "fastapi-0.136.1.dist-info": [
+      "fastapi"
+    ],
+    "greenlet-3.4.0.dist-info": [
+      "greenlet",
+      "include"
+    ],
+    "h11-0.16.0.dist-info": [
+      "h11"
+    ],
+    "httpcore-1.0.9.dist-info": [
+      "httpcore"
+    ],
+    "httpx-0.28.1.dist-info": [
+      "httpx"
+    ],
+    "idna-3.15.dist-info": [
+      "idna"
+    ],
+    "jiter-0.14.0.dist-info": [
+      "jiter"
+    ],
+    "openai-2.32.0.dist-info": [
+      "openai"
+    ],
+    "pillow-12.3.0.dist-info": [
+      "PIL"
+    ],
+    "pydantic_core-2.46.3.dist-info": [
+      "pydantic_core"
+    ],
+    "pydantic-2.13.3.dist-info": [
+      "pydantic"
+    ],
+    "python_dotenv-1.2.2.dist-info": [
+      "dotenv"
+    ],
+    "python_multipart-0.0.32.dist-info": [
+      "multipart",
+      "python_multipart"
+    ],
+    "requests-2.33.1.dist-info": [
+      "requests"
+    ],
+    "sniffio-1.3.1.dist-info": [
+      "sniffio"
+    ],
+    "socksio-1.0.0.dist-info": [
+      "socksio"
+    ],
+    "sqlalchemy-2.0.49.dist-info": [
+      "sqlalchemy"
+    ],
+    "starlette-1.3.1.dist-info": [
+      "starlette"
+    ],
+    "tqdm-4.67.3.dist-info": [
+      "tqdm"
+    ],
+    "typing_extensions-4.15.0.dist-info": [
+      "typing_extensions.py"
+    ],
+    "typing_inspection-0.4.2.dist-info": [
+      "typing_inspection"
+    ],
+    "urllib3-2.7.0.dist-info": [
+      "urllib3"
+    ],
+    "uvicorn-0.46.0.dist-info": [
+      "uvicorn"
+    ],
+    "youtube_transcript_api-1.0.3.dist-info": [
+      "youtube_transcript_api"
+    ]
+  }
+}

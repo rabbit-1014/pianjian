@@ -1,0 +1,1249 @@
+{
+  "schema_version": 1,
+  "scope": "Supplement for exactly 37 actual reader bundle packages flagged fullLicenseFileMissing; supplements existing notices, not a replacement or whole-project legal certification",
+  "covered": 35,
+  "unresolved": 2,
+  "notice_texts": [
+    {
+      "path": "licenses/0e80a2d229d2fd4f-MIT.txt",
+      "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138",
+      "bytes": 1063,
+      "source_urls": [
+        "https://raw.githubusercontent.com/radix-ui/primitives/fcef0668a5c827e5a4baac405474d75680f9a4eb/LICENSE"
+      ],
+      "packages": [
+        "@radix-ui_react-compose-refs@1.1.2",
+        "@radix-ui_react-use-layout-effect@1.1.1",
+        "@radix-ui_react-context@1.1.2",
+        "@radix-ui_react-use-callback-ref@1.1.1",
+        "@radix-ui_react-direction@1.1.1",
+        "@radix-ui_number@1.1.1",
+        "@radix-ui_react-use-escape-keydown@1.1.1",
+        "@radix-ui_react-id@1.1.1",
+        "@radix-ui_react-use-size@1.1.1",
+        "@radix-ui_react-use-previous@1.1.1"
+      ]
+    },
+    {
+      "path": "licenses/8bcb6db133b417da-MIT.txt",
+      "sha256": "8bcb6db133b417da60891d74be6ce583162ba9143be32ccc9e24cea7913ead14",
+      "bytes": 1075,
+      "source_urls": [
+        "https://raw.githubusercontent.com/rehypejs/rehype-minify/c4155515a636c62dad5bbcf74ae286e0355405df/license"
+      ],
+      "packages": [
+        "hast-util-to-string@2.0.0"
+      ]
+    },
+    {
+      "path": "licenses/5d367fb0a0734057-MIT.txt",
+      "sha256": "5d367fb0a07340571542eb4ee8eb1add62d37b71bad6786a57c2e9a86bf76c70",
+      "bytes": 1099,
+      "source_urls": [
+        "https://raw.githubusercontent.com/ant-design/ant-design-icons/038764e4e46499212751a452704f64231fa756ba/LICENSE"
+      ],
+      "packages": [
+        "@ant-design_icons-svg@4.4.2"
+      ]
+    },
+    {
+      "path": "licenses/536804b3adbff17d-MIT.txt",
+      "sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61",
+      "bytes": 1099,
+      "source_urls": [
+        "https://raw.githubusercontent.com/micromark/micromark/94b7679646bc0221899bba034f52f4abb3700f81/license"
+      ],
+      "packages": [
+        "micromark-util-chunked@1.1.0",
+        "micromark-util-combine-extensions@1.1.0",
+        "micromark-util-character@1.2.0",
+        "micromark-factory-space@1.1.0",
+        "micromark@3.2.0",
+        "micromark-util-classify-character@1.1.0",
+        "micromark-util-resolve-all@1.1.0",
+        "micromark-core-commonmark@1.1.0",
+        "micromark-util-subtokenize@1.1.0",
+        "micromark-factory-destination@1.1.0",
+        "micromark-factory-label@1.1.0",
+        "micromark-factory-title@1.1.0",
+        "micromark-factory-whitespace@1.1.0",
+        "micromark-util-normalize-identifier@1.1.0",
+        "micromark-util-html-tag-name@1.2.0",
+        "micromark-util-decode-numeric-character-reference@1.1.0",
+        "micromark-util-decode-string@1.1.0",
+        "micromark-util-encode@1.1.0",
+        "micromark-util-sanitize-uri@1.2.0"
+      ]
+    },
+    {
+      "path": "licenses/395c95f20598da65-MIT.txt",
+      "sha256": "395c95f20598da653ff1eb1cb9d74947c7fac689697147f1d192fd0242a0e635",
+      "bytes": 1098,
+      "source_urls": [
+        "https://raw.githubusercontent.com/reworkcss/css/v2.2.4/LICENSE"
+      ],
+      "packages": [
+        "inline-style-parser@0.1.1"
+      ]
+    },
+    {
+      "path": "licenses/cb992262f361a535-MIT.txt",
+      "sha256": "cb992262f361a5359e6771c28740d33c7041e15332ae8537fae40538992591a9",
+      "bytes": 1098,
+      "source_urls": [
+        "https://raw.githubusercontent.com/remarkjs/remark-math/dc2d10c2b3165311ab3f568f58742246f9c2a654/license",
+        "https://raw.githubusercontent.com/remarkjs/remark-math/e18d024ce76f90bd6b89366091aa2a5dda771864/license"
+      ],
+      "packages": [
+        "remark-math@5.1.1",
+        "rehype-katex@6.0.3"
+      ]
+    },
+    {
+      "path": "licenses/483acb265f182907-MIT.txt",
+      "sha256": "483acb265f182907d1caf6cff9c16c96f31325ed23792832cc5d8b12d5f88c8a",
+      "bytes": 1077,
+      "source_urls": [
+        "https://registry.npmjs.org/punycode.js/-/punycode.js-2.3.1.tgz#package/LICENSE-MIT.txt"
+      ],
+      "packages": [
+        "punycode.js@2.3.1"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "name": "@radix-ui/react-compose-refs",
+      "version": "1.1.2",
+      "repository": {
+        "url": "git+https://github.com/radix-ui/primitives.git",
+        "type": "git"
+      },
+      "gitHead": "fcef0668a5c827e5a4baac405474d75680f9a4eb",
+      "metadata_url": "https://registry.npmjs.org/%40radix-ui%2Freact-compose-refs/1.1.2",
+      "metadata_sha256": "a2446f7b24a5ea03f100d759c2daefe2379e4178e5415e860289272e28934e1a",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/@radix-ui/react-compose-refs/-/react-compose-refs-1.1.2.tgz",
+      "tarball_integrity": "sha512-z4eqJvfiNnFMHIIvXP3CY57y2WJs5g2v3X0zm9mEJkrkNv4rDxu+sg9Jh8EkXyeqBkB7SOcboo9dMVqhyrACIg==",
+      "tarball_sha256": "a3417c6290a04dd4dc34a8ce6b17be86da6c6a7d7455c5f47e16d7911777169f",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "@radix-ui/react-compose-refs",
+        "version": "1.1.2",
+        "source_name": "@radix-ui/react-compose-refs",
+        "source_version": "1.1.2-rc.9",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/radix-ui/primitives/fcef0668a5c827e5a4baac405474d75680f9a4eb/packages/react/compose-refs/package.json",
+        "sha256": "2fb5371da0d346fad9809621177e3357eaf6c78a379ff3bb0f6798d8aba94e91",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/0e80a2d229d2fd4f-MIT.txt",
+      "notice_sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    },
+    {
+      "name": "hast-util-to-string",
+      "version": "2.0.0",
+      "repository": {
+        "url": "git+https://github.com/rehypejs/rehype-minify.git#main",
+        "type": "git"
+      },
+      "gitHead": null,
+      "metadata_url": "https://registry.npmjs.org/hast-util-to-string/2.0.0",
+      "metadata_sha256": "29019c4f0b4c460667b41e69639389ea3eba662592a2a289ab76ea35032c0ee6",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/hast-util-to-string/-/hast-util-to-string-2.0.0.tgz",
+      "tarball_integrity": "sha512-02AQ3vLhuH3FisaMM+i/9sm4OXGSq1UhOOCpTLLQtHdL3tZt7qil69r8M8iDkZYyC0HCFylcYoP+8IO7ddta1A==",
+      "tarball_sha256": "2902870d14ace23754324de153b5589f92a67d46dbc93f7e546dead44a715ddf",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "hast-util-to-string",
+        "version": "2.0.0",
+        "error": "no gitHead"
+      },
+      "binding": "fixed historical official monorepo commit package name/version/MIT match; complete published runtime index.js byte-identical to installed and same-commit source",
+      "bound_revision": "c4155515a636c62dad5bbcf74ae286e0355405df",
+      "runtime_sha256": "d1e5abdb24a20fb5e2ad371486b7002c07be0e8b6895d76918997e6b94ab4308",
+      "status": "covered",
+      "notice_path": "licenses/8bcb6db133b417da-MIT.txt",
+      "notice_sha256": "8bcb6db133b417da60891d74be6ce583162ba9143be32ccc9e24cea7913ead14"
+    },
+    {
+      "name": "@radix-ui/react-use-layout-effect",
+      "version": "1.1.1",
+      "repository": {
+        "url": "git+https://github.com/radix-ui/primitives.git",
+        "type": "git"
+      },
+      "gitHead": "fcef0668a5c827e5a4baac405474d75680f9a4eb",
+      "metadata_url": "https://registry.npmjs.org/%40radix-ui%2Freact-use-layout-effect/1.1.1",
+      "metadata_sha256": "680e00911e47a18faae7cf93c18675483730ed86a56d89c586764617d3ef904d",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/@radix-ui/react-use-layout-effect/-/react-use-layout-effect-1.1.1.tgz",
+      "tarball_integrity": "sha512-RbJRS4UWQFkzHTTwVymMTUv8EqYhOp8dOOviLj2ugtTiXRaRQS7GLGxZTLL1jWhMeoSCf5zmcZkqTl9IiYfXcQ==",
+      "tarball_sha256": "fc152ce4e230913604de541dfa46af95e4c13d60e92640407a973b81272b51a7",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "@radix-ui/react-use-layout-effect",
+        "version": "1.1.1",
+        "source_name": "@radix-ui/react-use-layout-effect",
+        "source_version": "1.1.1-rc.9",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/radix-ui/primitives/fcef0668a5c827e5a4baac405474d75680f9a4eb/packages/react/use-layout-effect/package.json",
+        "sha256": "8fe79108b3af08d0337071fa8ab04d03dbcba63b9ddfa04da7e263b1cf40aaf8",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/0e80a2d229d2fd4f-MIT.txt",
+      "notice_sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    },
+    {
+      "name": "@radix-ui/react-context",
+      "version": "1.1.2",
+      "repository": {
+        "url": "git+https://github.com/radix-ui/primitives.git",
+        "type": "git"
+      },
+      "gitHead": "fcef0668a5c827e5a4baac405474d75680f9a4eb",
+      "metadata_url": "https://registry.npmjs.org/%40radix-ui%2Freact-context/1.1.2",
+      "metadata_sha256": "6fd61b601379b5524b15412f969e15ee0f417adb1309066f7d08e0de1a604991",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/@radix-ui/react-context/-/react-context-1.1.2.tgz",
+      "tarball_integrity": "sha512-jCi/QKUM2r1Ju5a3J64TH2A5SpKAgh0LpknyqdQ4m6DCV0xJ2HG1xARRwNGPQfi1SLdLWZ1OJz6F4OMBBNiGJA==",
+      "tarball_sha256": "f1ed108c0bf1896d19f7b695d882e0b9dddb23b1526eca6409e8b48149b8c934",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "@radix-ui/react-context",
+        "version": "1.1.2",
+        "source_name": "@radix-ui/react-context",
+        "source_version": "1.1.2-rc.9",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/radix-ui/primitives/fcef0668a5c827e5a4baac405474d75680f9a4eb/packages/react/context/package.json",
+        "sha256": "a18ab02a59363c8bafab708ed755e40ca5a29585cf3f79423504a4e421b257ec",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/0e80a2d229d2fd4f-MIT.txt",
+      "notice_sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    },
+    {
+      "name": "@radix-ui/react-use-callback-ref",
+      "version": "1.1.1",
+      "repository": {
+        "url": "git+https://github.com/radix-ui/primitives.git",
+        "type": "git"
+      },
+      "gitHead": "fcef0668a5c827e5a4baac405474d75680f9a4eb",
+      "metadata_url": "https://registry.npmjs.org/%40radix-ui%2Freact-use-callback-ref/1.1.1",
+      "metadata_sha256": "0a546529f2c55f3ab884ab2be3bdb6fbd3c3d8ce34a5551662f5da484603731c",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/@radix-ui/react-use-callback-ref/-/react-use-callback-ref-1.1.1.tgz",
+      "tarball_integrity": "sha512-FkBMwD+qbGQeMu1cOHnuGB6x4yzPjho8ap5WtbEJ26umhgqVXbhekKUQO+hZEL1vU92a3wHwdp0HAcqAUF5iDg==",
+      "tarball_sha256": "1c155d182c8a65220235aec52112944128866fb9524f5406203c47cd01c9a74b",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "@radix-ui/react-use-callback-ref",
+        "version": "1.1.1",
+        "source_name": "@radix-ui/react-use-callback-ref",
+        "source_version": "1.1.1-rc.9",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/radix-ui/primitives/fcef0668a5c827e5a4baac405474d75680f9a4eb/packages/react/use-callback-ref/package.json",
+        "sha256": "8a99446208eb85eeaa72a5fbd85d1bdd830f4db767d722f1fe87760dcce7c2ad",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/0e80a2d229d2fd4f-MIT.txt",
+      "notice_sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    },
+    {
+      "name": "@radix-ui/react-direction",
+      "version": "1.1.1",
+      "repository": {
+        "url": "git+https://github.com/radix-ui/primitives.git",
+        "type": "git"
+      },
+      "gitHead": "fcef0668a5c827e5a4baac405474d75680f9a4eb",
+      "metadata_url": "https://registry.npmjs.org/%40radix-ui%2Freact-direction/1.1.1",
+      "metadata_sha256": "312575db7a0feb75ab28b4d3b32ca125c532c93647b45e5a1b00ea4774e0c617",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/@radix-ui/react-direction/-/react-direction-1.1.1.tgz",
+      "tarball_integrity": "sha512-1UEWRX6jnOA2y4H5WczZ44gOOjTEmlqv1uNW4GAJEO5+bauCBhv8snY65Iw5/VOS/ghKN9gr2KjnLKxrsvoMVw==",
+      "tarball_sha256": "5eb20a248a5900771e69a4d2d42dfaa91c44826f9a82220572e1a3164c0131c4",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "@radix-ui/react-direction",
+        "version": "1.1.1",
+        "source_name": "@radix-ui/react-direction",
+        "source_version": "1.1.1-rc.9",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/radix-ui/primitives/fcef0668a5c827e5a4baac405474d75680f9a4eb/packages/react/direction/package.json",
+        "sha256": "458a6c1bd8053486d715d94d8ed7894913a629f153a0ae1a7bcedaeaca5f2e15",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/0e80a2d229d2fd4f-MIT.txt",
+      "notice_sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    },
+    {
+      "name": "@radix-ui/number",
+      "version": "1.1.1",
+      "repository": {
+        "url": "git+https://github.com/radix-ui/primitives.git",
+        "type": "git"
+      },
+      "gitHead": "fcef0668a5c827e5a4baac405474d75680f9a4eb",
+      "metadata_url": "https://registry.npmjs.org/%40radix-ui%2Fnumber/1.1.1",
+      "metadata_sha256": "e875c8bb712400f19455d1091c9899a9dd3432c9e26b2e1c49a5713830b45724",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/@radix-ui/number/-/number-1.1.1.tgz",
+      "tarball_integrity": "sha512-MkKCwxlXTgz6CFoJx3pCwn07GKp36+aZyu/u2Ln2VrA5DcdyCZkASEDBTd8x5whTQQL5CiYf4prXKLcgQdv29g==",
+      "tarball_sha256": "4c8cfcc6bc5d3b7e358e0889ea38dde6faba009c23b10fd74313a04a8a94aebb",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "@radix-ui/number",
+        "version": "1.1.1",
+        "source_name": "@radix-ui/number",
+        "source_version": "1.1.1-rc.9",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/radix-ui/primitives/fcef0668a5c827e5a4baac405474d75680f9a4eb/packages/core/number/package.json",
+        "sha256": "3894471eee9e0b6ff3169e84fa4c77056d758f3f5ae049549844e00f83729af0",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/0e80a2d229d2fd4f-MIT.txt",
+      "notice_sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    },
+    {
+      "name": "@radix-ui/react-use-escape-keydown",
+      "version": "1.1.1",
+      "repository": {
+        "url": "git+https://github.com/radix-ui/primitives.git",
+        "type": "git"
+      },
+      "gitHead": "fcef0668a5c827e5a4baac405474d75680f9a4eb",
+      "metadata_url": "https://registry.npmjs.org/%40radix-ui%2Freact-use-escape-keydown/1.1.1",
+      "metadata_sha256": "c95cb6d978674c6b5f2fb21773f52a0875bcc89d7ba0b88251ad99d0c1d36593",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/@radix-ui/react-use-escape-keydown/-/react-use-escape-keydown-1.1.1.tgz",
+      "tarball_integrity": "sha512-Il0+boE7w/XebUHyBjroE+DbByORGR9KKmITzbR7MyQ4akpORYP/ZmbhAr0DG7RmmBqoOnZdy2QlvajJ2QA59g==",
+      "tarball_sha256": "dc1121b1b1793279880daecfa04230de411404c8e9ac849c1d1c8714dd013e33",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "@radix-ui/react-use-escape-keydown",
+        "version": "1.1.1",
+        "source_name": "@radix-ui/react-use-escape-keydown",
+        "source_version": "1.1.1-rc.9",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/radix-ui/primitives/fcef0668a5c827e5a4baac405474d75680f9a4eb/packages/react/use-escape-keydown/package.json",
+        "sha256": "81b139eeb87fc5f95a628c21750de3ca524e2cc3ba917dc327b0645604776cc1",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/0e80a2d229d2fd4f-MIT.txt",
+      "notice_sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    },
+    {
+      "name": "@radix-ui/react-id",
+      "version": "1.1.1",
+      "repository": {
+        "url": "git+https://github.com/radix-ui/primitives.git",
+        "type": "git"
+      },
+      "gitHead": "fcef0668a5c827e5a4baac405474d75680f9a4eb",
+      "metadata_url": "https://registry.npmjs.org/%40radix-ui%2Freact-id/1.1.1",
+      "metadata_sha256": "742d8093c9e3e95a97a3316b3deb560999385ccf284bd76da89d146b924aaefb",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/@radix-ui/react-id/-/react-id-1.1.1.tgz",
+      "tarball_integrity": "sha512-kGkGegYIdQsOb4XjsfM97rXsiHaBwco+hFI66oO4s9LU+PLAC5oJ7khdOVFxkhsmlbpUqDAvXw11CluXP+jkHg==",
+      "tarball_sha256": "a10d67becad6bc10846f9bc0a79e4a15a285eadca6eae4d88d06bea5586bcafb",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "@radix-ui/react-id",
+        "version": "1.1.1",
+        "source_name": "@radix-ui/react-id",
+        "source_version": "1.1.1-rc.9",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/radix-ui/primitives/fcef0668a5c827e5a4baac405474d75680f9a4eb/packages/react/id/package.json",
+        "sha256": "5bf28a99d7685a9fe4b86750160670613c56393b787fa5eeb97f787da5249d9b",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/0e80a2d229d2fd4f-MIT.txt",
+      "notice_sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    },
+    {
+      "name": "@radix-ui/react-use-size",
+      "version": "1.1.1",
+      "repository": {
+        "url": "git+https://github.com/radix-ui/primitives.git",
+        "type": "git"
+      },
+      "gitHead": "fcef0668a5c827e5a4baac405474d75680f9a4eb",
+      "metadata_url": "https://registry.npmjs.org/%40radix-ui%2Freact-use-size/1.1.1",
+      "metadata_sha256": "f04bb6982b6f50a527edc9276e8dc5efe0658ff8870f979548a9dbc40d66d8b0",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/@radix-ui/react-use-size/-/react-use-size-1.1.1.tgz",
+      "tarball_integrity": "sha512-ewrXRDTAqAXlkl6t/fkXWNAhFX9I+CkKlw6zjEwk86RSPKwZr3xpBRso655aqYafwtnbpHLj6toFzmd6xdVptQ==",
+      "tarball_sha256": "c939dd43081637e69a7033e6a0e23ace43bc3edc2dbd2cb26b27fddcd80a6bbb",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "@radix-ui/react-use-size",
+        "version": "1.1.1",
+        "source_name": "@radix-ui/react-use-size",
+        "source_version": "1.1.1-rc.9",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/radix-ui/primitives/fcef0668a5c827e5a4baac405474d75680f9a4eb/packages/react/use-size/package.json",
+        "sha256": "db01f1df52bd01ebb2deb083ec8773e6208c2c7b9a28ba03f8995b00695090b4",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/0e80a2d229d2fd4f-MIT.txt",
+      "notice_sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    },
+    {
+      "name": "@radix-ui/react-use-previous",
+      "version": "1.1.1",
+      "repository": {
+        "url": "git+https://github.com/radix-ui/primitives.git",
+        "type": "git"
+      },
+      "gitHead": "fcef0668a5c827e5a4baac405474d75680f9a4eb",
+      "metadata_url": "https://registry.npmjs.org/%40radix-ui%2Freact-use-previous/1.1.1",
+      "metadata_sha256": "67f4e86a54423adaa295e8322b339df4128c8fc55efd407f99f61698c9f414e4",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/@radix-ui/react-use-previous/-/react-use-previous-1.1.1.tgz",
+      "tarball_integrity": "sha512-2dHfToCj/pzca2Ck724OZ5L0EVrr3eHRNsG/b3xQJLA2hZpVCS99bLAX+hm1IHXDEnzU6by5z/5MIY794/a8NQ==",
+      "tarball_sha256": "6822dd3497b440baf5254cd13dce70c192ac2961759f4e88bc66dcc216adf1d8",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "@radix-ui/react-use-previous",
+        "version": "1.1.1",
+        "source_name": "@radix-ui/react-use-previous",
+        "source_version": "1.1.1-rc.9",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/radix-ui/primitives/fcef0668a5c827e5a4baac405474d75680f9a4eb/packages/react/use-previous/package.json",
+        "sha256": "ba9216bf53737923b34744e20c72c74d710014684bd6e744c7add95bd1551e0a",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/0e80a2d229d2fd4f-MIT.txt",
+      "notice_sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
+    },
+    {
+      "name": "react-remove-scroll-bar",
+      "version": "2.3.8",
+      "repository": {
+        "url": "git+https://github.com/theKashey/react-remove-scroll-bar.git",
+        "type": "git"
+      },
+      "gitHead": "b3b1287aad81def2e2ae707274b74531b61ddbaf",
+      "metadata_url": "https://registry.npmjs.org/react-remove-scroll-bar/2.3.8",
+      "metadata_sha256": "826c618ece09367334160c1ab3a272fd54f8f12e3b0a45f75b0f2660d285855a",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/react-remove-scroll-bar/-/react-remove-scroll-bar-2.3.8.tgz",
+      "tarball_integrity": "sha512-9r+yi9+mgU33AKcj6IbT9oRCO78WriSj6t/cF8DWBZJ9aOGPOTEDvdUDz1FwKim7QXWwmHqtdHnRJfhAxEG46Q==",
+      "tarball_sha256": "ccc872d7a2dc007cbf9d755f30d56b8d80eabdbe22c44c95a709129bfdc46f01",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "react-remove-scroll-bar",
+        "version": "2.3.8",
+        "url": "https://raw.githubusercontent.com/theKashey/react-remove-scroll-bar/b3b1287aad81def2e2ae707274b74531b61ddbaf/package.json",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "status": "unresolved",
+      "reason": "Exact npm gitHead b3b1287aad81def2e2ae707274b74531b61ddbaf not available at declared repository (404 raw/422 tree). Official package history/tags top release 2.3.7. Exact tarball has MIT declaration but no complete copyright/license. Did not substitute floating/latest or 2.3.7 license."
+    },
+    {
+      "name": "@ant-design/icons-svg",
+      "version": "4.4.2",
+      "repository": {
+        "url": "git+https://github.com/ant-design/ant-design-icons.git",
+        "type": "git"
+      },
+      "gitHead": "038764e4e46499212751a452704f64231fa756ba",
+      "metadata_url": "https://registry.npmjs.org/%40ant-design%2Ficons-svg/4.4.2",
+      "metadata_sha256": "f08c36d751e9262cad9d5bee0cf107182062729e5671684da5998d0d5381b36a",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/@ant-design/icons-svg/-/icons-svg-4.4.2.tgz",
+      "tarball_integrity": "sha512-vHbT+zJEVzllwP+CM+ul7reTEfBR0vgxFe7+lREAsAA7YGsYpboiq2sQNeQeRvh09GfQgs/GyFEvZpJ9cLXpXA==",
+      "tarball_sha256": "0517aef233f630d4a9b36a949b125ce88a64e6833e6d7f07012f99c788fb6e83",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "@ant-design/icons-svg",
+        "version": "4.4.2",
+        "source_name": "@ant-design/icons-svg",
+        "source_version": "4.4.2",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/ant-design/ant-design-icons/038764e4e46499212751a452704f64231fa756ba/packages/icons-svg/package.json",
+        "sha256": "abbeb2c3dd7e9aee60522b9cd12f30a91c2a3de39a068a876ee4bb162ea9bf71",
+        "matches": true
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "status": "covered",
+      "notice_path": "licenses/5d367fb0a0734057-MIT.txt",
+      "notice_sha256": "5d367fb0a07340571542eb4ee8eb1add62d37b71bad6786a57c2e9a86bf76c70"
+    },
+    {
+      "name": "micromark-util-chunked",
+      "version": "1.1.0",
+      "repository": {
+        "url": "git+https://github.com/micromark/micromark.git#main",
+        "type": "git"
+      },
+      "gitHead": "94b7679646bc0221899bba034f52f4abb3700f81",
+      "metadata_url": "https://registry.npmjs.org/micromark-util-chunked/1.1.0",
+      "metadata_sha256": "e2529eb5f732c84aae773f76f509a2c7c938affca6f20f0c3dce6d03b7155f72",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/micromark-util-chunked/-/micromark-util-chunked-1.1.0.tgz",
+      "tarball_integrity": "sha512-Ye01HXpkZPNcV6FiyoW2fGZDUw4Yc7vT0E9Sad83+bEDiCJ1uXu0S3mr8WLpsz3HaG3x2q0HM6CTuPdcZcluFQ==",
+      "tarball_sha256": "af9a0784a5680fc35c80e2a426e776a8c487f8658b9d3e3ff9b3637a2aaad0ff",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "micromark-util-chunked",
+        "version": "1.1.0",
+        "source_name": "micromark-util-chunked",
+        "source_version": "1.0.0",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/micromark/micromark/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-chunked/package.json",
+        "sha256": "b2c30e02aa4d0d9c873dc0c4e72f09f7bf68a1e24a143e25f838286426c9239a",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/536804b3adbff17d-MIT.txt",
+      "notice_sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+    },
+    {
+      "name": "micromark-util-combine-extensions",
+      "version": "1.1.0",
+      "repository": {
+        "url": "git+https://github.com/micromark/micromark.git#main",
+        "type": "git"
+      },
+      "gitHead": "94b7679646bc0221899bba034f52f4abb3700f81",
+      "metadata_url": "https://registry.npmjs.org/micromark-util-combine-extensions/1.1.0",
+      "metadata_sha256": "e725f04438279d1c0301a9e800b1fd4725100ea74984d8309e57b7c365218d9a",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/micromark-util-combine-extensions/-/micromark-util-combine-extensions-1.1.0.tgz",
+      "tarball_integrity": "sha512-Q20sp4mfNf9yEqDL50WwuWZHUrCO4fEyeDCnMGmG5Pr0Cz15Uo7KBs6jq+dq0EgX4DPwwrh9m0X+zPV1ypFvUA==",
+      "tarball_sha256": "c45b808f4fd6e4660def25b648fe03935564abff09d50b9ac7048581e2592ed6",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "micromark-util-combine-extensions",
+        "version": "1.1.0",
+        "source_name": "micromark-util-combine-extensions",
+        "source_version": "1.0.0",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/micromark/micromark/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-combine-extensions/package.json",
+        "sha256": "e487ef4985ebe29d133764a0c6daba95bbc286497460f1524ab3728a19a7d219",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/536804b3adbff17d-MIT.txt",
+      "notice_sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+    },
+    {
+      "name": "micromark-util-character",
+      "version": "1.2.0",
+      "repository": {
+        "url": "git+https://github.com/micromark/micromark.git#main",
+        "type": "git"
+      },
+      "gitHead": "94b7679646bc0221899bba034f52f4abb3700f81",
+      "metadata_url": "https://registry.npmjs.org/micromark-util-character/1.2.0",
+      "metadata_sha256": "8e0f14ebcd03cc5de5f9a12a2409b1e990eeb8eca8e8313c8f7dc43fd1cffa1f",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/micromark-util-character/-/micromark-util-character-1.2.0.tgz",
+      "tarball_integrity": "sha512-lXraTwcX3yH/vMDaFWCQJP1uIszLVebzUa3ZHdrgxr7KEU/9mL4mVgCpGbyhvNLNlauROiNUq7WN5u7ndbY6xg==",
+      "tarball_sha256": "5e78d2a9a98e8da46e2a10a42493921ccd953eac0711baaaf92630bf8f9b77a2",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "micromark-util-character",
+        "version": "1.2.0",
+        "source_name": "micromark-util-character",
+        "source_version": "1.1.0",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/micromark/micromark/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-character/package.json",
+        "sha256": "1e57e6b3780e21c0fa67079ea780148c53fe8dca64ee58caa7f64465bd172b72",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/536804b3adbff17d-MIT.txt",
+      "notice_sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+    },
+    {
+      "name": "micromark-factory-space",
+      "version": "1.1.0",
+      "repository": {
+        "url": "git+https://github.com/micromark/micromark.git#main",
+        "type": "git"
+      },
+      "gitHead": "94b7679646bc0221899bba034f52f4abb3700f81",
+      "metadata_url": "https://registry.npmjs.org/micromark-factory-space/1.1.0",
+      "metadata_sha256": "2ca9679ae7c970dd637a74c4b2aae5c64059ecc0a53f51ad7505586b4dc2a98c",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/micromark-factory-space/-/micromark-factory-space-1.1.0.tgz",
+      "tarball_integrity": "sha512-cRzEj7c0OL4Mw2v6nwzttyOZe8XY/Z8G0rzmWQZTBi/jjwyw/U4uqKtUORXQrR5bAZZnbTI/feRV/R7hc4jQYQ==",
+      "tarball_sha256": "2360c6dbf2988afef74bf4c0153c42a9aa4f1860fbdabd4fa8c2c9ebdc5bc8f6",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "micromark-factory-space",
+        "version": "1.1.0",
+        "source_name": "micromark-factory-space",
+        "source_version": "1.0.0",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/micromark/micromark/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-factory-space/package.json",
+        "sha256": "8e29b83fab51d212e7e6a2580fabeb552e03967af9f3110b780681f79ba0e653",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/536804b3adbff17d-MIT.txt",
+      "notice_sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+    },
+    {
+      "name": "micromark",
+      "version": "3.2.0",
+      "repository": {
+        "url": "git+https://github.com/micromark/micromark.git#main",
+        "type": "git"
+      },
+      "gitHead": "94b7679646bc0221899bba034f52f4abb3700f81",
+      "metadata_url": "https://registry.npmjs.org/micromark/3.2.0",
+      "metadata_sha256": "30c115b3a519505f56a273502e6af7b00d013b6276c5bd71681372b785ab8deb",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/micromark/-/micromark-3.2.0.tgz",
+      "tarball_integrity": "sha512-uD66tJj54JLYq0De10AhWycZWGQNUvDI55xPgk2sQM5kn1JYlhbCMTtEeT27+vAhW2FBQxLlOmS3pmA7/2z4aA==",
+      "tarball_sha256": "afe5375e20cb20d9f3ccd3ea99762a618c898b02664cb5a72225895e69e53cf5",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "micromark",
+        "version": "3.2.0",
+        "source_name": "micromark",
+        "source_version": "3.1.0",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/micromark/micromark/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark/package.json",
+        "sha256": "f10a532eccfdf30410c6a70a5857f5db6030f22143aaacdce6c9e606cc0c3ea4",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/536804b3adbff17d-MIT.txt",
+      "notice_sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+    },
+    {
+      "name": "micromark-util-classify-character",
+      "version": "1.1.0",
+      "repository": {
+        "url": "git+https://github.com/micromark/micromark.git#main",
+        "type": "git"
+      },
+      "gitHead": "94b7679646bc0221899bba034f52f4abb3700f81",
+      "metadata_url": "https://registry.npmjs.org/micromark-util-classify-character/1.1.0",
+      "metadata_sha256": "9a8e94d8dd31348b34e041ca3758843d1b48bd93be0f1f73db9537810bb60114",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/micromark-util-classify-character/-/micromark-util-classify-character-1.1.0.tgz",
+      "tarball_integrity": "sha512-SL0wLxtKSnklKSUplok1WQFoGhUdWYKggKUiqhX+Swala+BtptGCu5iPRc+xvzJ4PXE/hwM3FNXsfEVgoZsWbw==",
+      "tarball_sha256": "c93f3f1095eb6ba10c45e459453ea991103c56112cbbc7da4d039763d4c8df94",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "micromark-util-classify-character",
+        "version": "1.1.0",
+        "source_name": "micromark-util-classify-character",
+        "source_version": "1.0.0",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/micromark/micromark/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-classify-character/package.json",
+        "sha256": "9e9e245c3fe46ab58f107a650325fc3e204f23188820f1ccd810ba92552b7f8c",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/536804b3adbff17d-MIT.txt",
+      "notice_sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+    },
+    {
+      "name": "micromark-util-resolve-all",
+      "version": "1.1.0",
+      "repository": {
+        "url": "git+https://github.com/micromark/micromark.git#main",
+        "type": "git"
+      },
+      "gitHead": "94b7679646bc0221899bba034f52f4abb3700f81",
+      "metadata_url": "https://registry.npmjs.org/micromark-util-resolve-all/1.1.0",
+      "metadata_sha256": "e585c7a51230790d31c0f0c606627102a6b71f9837e39658481c620bd4c35103",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/micromark-util-resolve-all/-/micromark-util-resolve-all-1.1.0.tgz",
+      "tarball_integrity": "sha512-b/G6BTMSg+bX+xVCshPTPyAu2tmA0E4X98NSR7eIbeC6ycCqCeE7wjfDIgzEbkzdEVJXRtOG4FbEm/uGbCRouA==",
+      "tarball_sha256": "cc3f5a352cd0841a121cf12b9449c547bd97aa7c1bf7fb69701cf8fffd06397c",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "micromark-util-resolve-all",
+        "version": "1.1.0",
+        "source_name": "micromark-util-resolve-all",
+        "source_version": "1.0.0",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/micromark/micromark/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-resolve-all/package.json",
+        "sha256": "c1a6156ae4945265cdf6598540e110a3dcba9fd71b84f4e2afc0cf3b2b62dd19",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/536804b3adbff17d-MIT.txt",
+      "notice_sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+    },
+    {
+      "name": "micromark-core-commonmark",
+      "version": "1.1.0",
+      "repository": {
+        "url": "git+https://github.com/micromark/micromark.git#main",
+        "type": "git"
+      },
+      "gitHead": "94b7679646bc0221899bba034f52f4abb3700f81",
+      "metadata_url": "https://registry.npmjs.org/micromark-core-commonmark/1.1.0",
+      "metadata_sha256": "6f070950dc26f1760fa8891ed8452effe076e3ef64648634e96acabb6e26b597",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/micromark-core-commonmark/-/micromark-core-commonmark-1.1.0.tgz",
+      "tarball_integrity": "sha512-BgHO1aRbolh2hcrzL2d1La37V0Aoz73ymF8rAcKnohLy93titmv62E0gP8Hrx9PKcKrqCZ1BbLGbP3bEhoXYlw==",
+      "tarball_sha256": "48c6813f8cd7afc54c1c36bd71bce625b245106e5527212a5a3811fbc6f58a75",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "micromark-core-commonmark",
+        "version": "1.1.0",
+        "source_name": "micromark-core-commonmark",
+        "source_version": "1.0.6",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/micromark/micromark/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-core-commonmark/package.json",
+        "sha256": "a7fb79ec8fec711979e283cd846268dad85da0193c5b0c346780fbe936d9baf7",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/536804b3adbff17d-MIT.txt",
+      "notice_sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+    },
+    {
+      "name": "micromark-util-subtokenize",
+      "version": "1.1.0",
+      "repository": {
+        "url": "git+https://github.com/micromark/micromark.git#main",
+        "type": "git"
+      },
+      "gitHead": "94b7679646bc0221899bba034f52f4abb3700f81",
+      "metadata_url": "https://registry.npmjs.org/micromark-util-subtokenize/1.1.0",
+      "metadata_sha256": "5448fae6ea08d3dad47f2240e531670a6acb1e3f29d5ea53cbfd25264828b818",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/micromark-util-subtokenize/-/micromark-util-subtokenize-1.1.0.tgz",
+      "tarball_integrity": "sha512-kUQHyzRoxvZO2PuLzMt2P/dwVsTiivCK8icYTeR+3WgbuPqfHgPPy7nFKbeqRivBvn/3N3GBiNC+JRTMSxEC7A==",
+      "tarball_sha256": "11e2512f4b1312af67e002d7eae557d40f30d362f205bfc65316f2f5867673d3",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "micromark-util-subtokenize",
+        "version": "1.1.0",
+        "source_name": "micromark-util-subtokenize",
+        "source_version": "1.0.2",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/micromark/micromark/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-subtokenize/package.json",
+        "sha256": "0d6262b4d1c1a035c1fdd20cdbb8c435f22d68cb43c924ea02005ab09e7c9e9d",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/536804b3adbff17d-MIT.txt",
+      "notice_sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+    },
+    {
+      "name": "micromark-factory-destination",
+      "version": "1.1.0",
+      "repository": {
+        "url": "git+https://github.com/micromark/micromark.git#main",
+        "type": "git"
+      },
+      "gitHead": "94b7679646bc0221899bba034f52f4abb3700f81",
+      "metadata_url": "https://registry.npmjs.org/micromark-factory-destination/1.1.0",
+      "metadata_sha256": "e162edbcef2abd23c2b9211f2b2754a88aa3bc444dd4ea35649698e96a3d9950",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/micromark-factory-destination/-/micromark-factory-destination-1.1.0.tgz",
+      "tarball_integrity": "sha512-XaNDROBgx9SgSChd69pjiGKbV+nfHGDPVYFs5dOoDd7ZnMAE+Cuu91BCpsY8RT2NP9vo/B8pds2VQNCLiu0zhg==",
+      "tarball_sha256": "ee7f226d7d32ea620d03f978c280bd2b4a8f2b7de4f478341601d052afae7f6b",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "micromark-factory-destination",
+        "version": "1.1.0",
+        "source_name": "micromark-factory-destination",
+        "source_version": "1.0.0",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/micromark/micromark/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-factory-destination/package.json",
+        "sha256": "910bec3968800869adaa22d234aa68eff00e16a863a6dfab1b6186c7094fa2ec",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/536804b3adbff17d-MIT.txt",
+      "notice_sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+    },
+    {
+      "name": "micromark-factory-label",
+      "version": "1.1.0",
+      "repository": {
+        "url": "git+https://github.com/micromark/micromark.git#main",
+        "type": "git"
+      },
+      "gitHead": "94b7679646bc0221899bba034f52f4abb3700f81",
+      "metadata_url": "https://registry.npmjs.org/micromark-factory-label/1.1.0",
+      "metadata_sha256": "ec2ac90563047c8179d511388b221a6a850643d9f5a11e857ae77406e34d79e4",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/micromark-factory-label/-/micromark-factory-label-1.1.0.tgz",
+      "tarball_integrity": "sha512-OLtyez4vZo/1NjxGhcpDSbHQ+m0IIGnT8BoPamh+7jVlzLJBH98zzuCoUeMxvM6WsNeh8wx8cKvqLiPHEACn0w==",
+      "tarball_sha256": "ae45d5f2f48d4c1965a091ff9ee9818094ab17bbcc71840472b4d19e5c0f0d4a",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "micromark-factory-label",
+        "version": "1.1.0",
+        "source_name": "micromark-factory-label",
+        "source_version": "1.0.2",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/micromark/micromark/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-factory-label/package.json",
+        "sha256": "779b4e2670c38a15c9d49dbd865ea3f7e24e89d77b7506521ba427f51e19c64d",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/536804b3adbff17d-MIT.txt",
+      "notice_sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+    },
+    {
+      "name": "micromark-factory-title",
+      "version": "1.1.0",
+      "repository": {
+        "url": "git+https://github.com/micromark/micromark.git#main",
+        "type": "git"
+      },
+      "gitHead": "94b7679646bc0221899bba034f52f4abb3700f81",
+      "metadata_url": "https://registry.npmjs.org/micromark-factory-title/1.1.0",
+      "metadata_sha256": "115a59cbef0cb077ebbb7a78949f0e33f60c824f43d70fa13dcee70e8ce4aa3d",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/micromark-factory-title/-/micromark-factory-title-1.1.0.tgz",
+      "tarball_integrity": "sha512-J7n9R3vMmgjDOCY8NPw55jiyaQnH5kBdV2/UXCtZIpnHH3P6nHUKaH7XXEYuWwx/xUJcawa8plLBEjMPU24HzQ==",
+      "tarball_sha256": "baf6362dcfed49901eb511531f6cc83705c0486b45285c9e290c574345713b40",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "micromark-factory-title",
+        "version": "1.1.0",
+        "source_name": "micromark-factory-title",
+        "source_version": "1.0.2",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/micromark/micromark/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-factory-title/package.json",
+        "sha256": "a9238c833dcc4c286693f20bb7e99d60ab25619968a0a0303bc269bccb49281a",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/536804b3adbff17d-MIT.txt",
+      "notice_sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+    },
+    {
+      "name": "micromark-factory-whitespace",
+      "version": "1.1.0",
+      "repository": {
+        "url": "git+https://github.com/micromark/micromark.git#main",
+        "type": "git"
+      },
+      "gitHead": "94b7679646bc0221899bba034f52f4abb3700f81",
+      "metadata_url": "https://registry.npmjs.org/micromark-factory-whitespace/1.1.0",
+      "metadata_sha256": "2558439b6ff8561ad3594b2641ea2f81bc9e259465b38958a75e45be6ee8bb04",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/micromark-factory-whitespace/-/micromark-factory-whitespace-1.1.0.tgz",
+      "tarball_integrity": "sha512-v2WlmiymVSp5oMg+1Q0N1Lxmt6pMhIHD457whWM7/GUlEks1hI9xj5w3zbc4uuMKXGisksZk8DzP2UyGbGqNsQ==",
+      "tarball_sha256": "425e7dbbad0fc6ee4a45fea0d45427cb766a30d749e79198d9f0b784690b6b75",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "micromark-factory-whitespace",
+        "version": "1.1.0",
+        "source_name": "micromark-factory-whitespace",
+        "source_version": "1.0.0",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/micromark/micromark/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-factory-whitespace/package.json",
+        "sha256": "544a2935ec89a6017958184129771fe114a74b03b3829b2e9c145fb163e2679a",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/536804b3adbff17d-MIT.txt",
+      "notice_sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+    },
+    {
+      "name": "micromark-util-normalize-identifier",
+      "version": "1.1.0",
+      "repository": {
+        "url": "git+https://github.com/micromark/micromark.git#main",
+        "type": "git"
+      },
+      "gitHead": "94b7679646bc0221899bba034f52f4abb3700f81",
+      "metadata_url": "https://registry.npmjs.org/micromark-util-normalize-identifier/1.1.0",
+      "metadata_sha256": "bb05301a4f908ee56fbf75f65d1049106bfc59e3295b41c1df9cd69d8ba6852b",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/micromark-util-normalize-identifier/-/micromark-util-normalize-identifier-1.1.0.tgz",
+      "tarball_integrity": "sha512-N+w5vhqrBihhjdpM8+5Xsxy71QWqGn7HYNUvch71iV2PM7+E3uWGox1Qp90loa1ephtCxG2ftRV/Conitc6P2Q==",
+      "tarball_sha256": "3ab60be80f226f0a3c12982cf0052006e7902ff5c896f1824705abd1eff9d23c",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "micromark-util-normalize-identifier",
+        "version": "1.1.0",
+        "source_name": "micromark-util-normalize-identifier",
+        "source_version": "1.0.0",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/micromark/micromark/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-normalize-identifier/package.json",
+        "sha256": "d0d06d3a83cec45ebd7d3b1ddd6011cf846af38670c01dcefed1a8099b53b1f0",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/536804b3adbff17d-MIT.txt",
+      "notice_sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+    },
+    {
+      "name": "micromark-util-html-tag-name",
+      "version": "1.2.0",
+      "repository": {
+        "url": "git+https://github.com/micromark/micromark.git#main",
+        "type": "git"
+      },
+      "gitHead": "94b7679646bc0221899bba034f52f4abb3700f81",
+      "metadata_url": "https://registry.npmjs.org/micromark-util-html-tag-name/1.2.0",
+      "metadata_sha256": "5391fdf9f165285e69a58ade7f60a3c166e5b62f0ad397ad6bb9570380868bad",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/micromark-util-html-tag-name/-/micromark-util-html-tag-name-1.2.0.tgz",
+      "tarball_integrity": "sha512-VTQzcuQgFUD7yYztuQFKXT49KghjtETQ+Wv/zUjGSGBioZnkA4P1XXZPT1FHeJA6RwRXSF47yvJ1tsJdoxwO+Q==",
+      "tarball_sha256": "4cddd8a5eaa91034ad63be05c42f6cce11daea635a40866e2c14e6adca59dd08",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "micromark-util-html-tag-name",
+        "version": "1.2.0",
+        "source_name": "micromark-util-html-tag-name",
+        "source_version": "1.1.0",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/micromark/micromark/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-html-tag-name/package.json",
+        "sha256": "505a2813a94bba9fac662e65673d4e464268acdc7b509b10dac4ec73152f48c4",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/536804b3adbff17d-MIT.txt",
+      "notice_sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+    },
+    {
+      "name": "micromark-util-decode-numeric-character-reference",
+      "version": "1.1.0",
+      "repository": {
+        "url": "git+https://github.com/micromark/micromark.git#main",
+        "type": "git"
+      },
+      "gitHead": "94b7679646bc0221899bba034f52f4abb3700f81",
+      "metadata_url": "https://registry.npmjs.org/micromark-util-decode-numeric-character-reference/1.1.0",
+      "metadata_sha256": "867ff9a5119f3f2b77c829fce2aecafb2831149f9687af2e6edb219d29b5fbf7",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/micromark-util-decode-numeric-character-reference/-/micromark-util-decode-numeric-character-reference-1.1.0.tgz",
+      "tarball_integrity": "sha512-m9V0ExGv0jB1OT21mrWcuf4QhP46pH1KkfWy9ZEezqHKAxkj4mPCy3nIH1rkbdMlChLHX531eOrymlwyZIf2iw==",
+      "tarball_sha256": "1b93670653cff5fe7ddeca92867fbe94a6e7b3a15b93247e0d35c39c675130c9",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "micromark-util-decode-numeric-character-reference",
+        "version": "1.1.0",
+        "source_name": "micromark-util-decode-numeric-character-reference",
+        "source_version": "1.0.0",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/micromark/micromark/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-decode-numeric-character-reference/package.json",
+        "sha256": "2aa586b0787b03d4a751273970a1b97ca4f1f2ea0cfb21a7dd0af14df7480850",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/536804b3adbff17d-MIT.txt",
+      "notice_sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+    },
+    {
+      "name": "micromark-util-decode-string",
+      "version": "1.1.0",
+      "repository": {
+        "url": "git+https://github.com/micromark/micromark.git#main",
+        "type": "git"
+      },
+      "gitHead": "94b7679646bc0221899bba034f52f4abb3700f81",
+      "metadata_url": "https://registry.npmjs.org/micromark-util-decode-string/1.1.0",
+      "metadata_sha256": "893d2a991dadf623c8afcfc0061b8b740c61476f421a461c29264e1dfce7596b",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/micromark-util-decode-string/-/micromark-util-decode-string-1.1.0.tgz",
+      "tarball_integrity": "sha512-YphLGCK8gM1tG1bd54azwyrQRjCFcmgj2S2GoJDNnh4vYtnL38JS8M4gpxzOPNyHdNEpheyWXCTnnTDY3N+NVQ==",
+      "tarball_sha256": "673727036cde2a3fd6a82cc04b0cb30ee2bf308d997e90f437f717d0b7920ccd",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "micromark-util-decode-string",
+        "version": "1.1.0",
+        "source_name": "micromark-util-decode-string",
+        "source_version": "1.0.2",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/micromark/micromark/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-decode-string/package.json",
+        "sha256": "864ee1552ee6d0c62e80d74279d2f8317244fe2aadbee29788fc2e3b57be9b9d",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/536804b3adbff17d-MIT.txt",
+      "notice_sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+    },
+    {
+      "name": "micromark-util-encode",
+      "version": "1.1.0",
+      "repository": {
+        "url": "git+https://github.com/micromark/micromark.git#main",
+        "type": "git"
+      },
+      "gitHead": "94b7679646bc0221899bba034f52f4abb3700f81",
+      "metadata_url": "https://registry.npmjs.org/micromark-util-encode/1.1.0",
+      "metadata_sha256": "ad37575cb7435fce34b3b6ebf3e999fca71b753e5d7b43891d19375fd24dc328",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/micromark-util-encode/-/micromark-util-encode-1.1.0.tgz",
+      "tarball_integrity": "sha512-EuEzTWSTAj9PA5GOAs992GzNh2dGQO52UvAbtSOMvXTxv3Criqb6IOzJUBCmEqrrXSblJIJBbFFv6zPxpreiJw==",
+      "tarball_sha256": "c525c828e5e16c2f8e77a36d45ce4867cc085f583b2a1e88d1518f6dfc8e243f",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "micromark-util-encode",
+        "version": "1.1.0",
+        "source_name": "micromark-util-encode",
+        "source_version": "1.0.1",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/micromark/micromark/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-encode/package.json",
+        "sha256": "4e8521d76525f44002af30c8127a252f066540c826c6fb49da1020ed6c94a53d",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/536804b3adbff17d-MIT.txt",
+      "notice_sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+    },
+    {
+      "name": "micromark-util-sanitize-uri",
+      "version": "1.2.0",
+      "repository": {
+        "url": "git+https://github.com/micromark/micromark.git#main",
+        "type": "git"
+      },
+      "gitHead": "94b7679646bc0221899bba034f52f4abb3700f81",
+      "metadata_url": "https://registry.npmjs.org/micromark-util-sanitize-uri/1.2.0",
+      "metadata_sha256": "393a8724f921f1f9132dc8c26ab7f50724dbb94d0ceb879a3844a5feed7ea35b",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/micromark-util-sanitize-uri/-/micromark-util-sanitize-uri-1.2.0.tgz",
+      "tarball_integrity": "sha512-QO4GXv0XZfWey4pYFndLUKEAktKkG5kZTdUNaTAkzbuJxn2tNBOr+QtxR2XpWaMhbImT2dPzyLrPXLlPhph34A==",
+      "tarball_sha256": "ec390e18f93d0e8b2906f47142492d493cef6c950c445ace956487eb80794f94",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "micromark-util-sanitize-uri",
+        "version": "1.2.0",
+        "source_name": "micromark-util-sanitize-uri",
+        "source_version": "1.1.0",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/micromark/micromark/94b7679646bc0221899bba034f52f4abb3700f81/packages/micromark-util-sanitize-uri/package.json",
+        "sha256": "fb62d0272d76440278647bf9f752b9ca10331265edaca50c0abee2625a35df23",
+        "matches": false
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "source_version_caveat": "Source package version differs because npm release metadata points to this pre-publication revision; no byte-identical source or reproducible-build claim. Exact published metadata is retained as revision authority.",
+      "status": "covered",
+      "notice_path": "licenses/536804b3adbff17d-MIT.txt",
+      "notice_sha256": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+    },
+    {
+      "name": "inline-style-parser",
+      "version": "0.1.1",
+      "repository": {
+        "url": "git+https://github.com/remarkablemark/inline-style-parser.git",
+        "type": "git"
+      },
+      "gitHead": "f9a2d42e2e519b0453cfebbe18b463610ef1a7e5",
+      "metadata_url": "https://registry.npmjs.org/inline-style-parser/0.1.1",
+      "metadata_sha256": "d2cbbe01feb801cd3ea77de5fb21c012336ae67cfcd30d6460376e527692d224",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/inline-style-parser/-/inline-style-parser-0.1.1.tgz",
+      "tarball_integrity": "sha512-7NXolsK4CAS5+xvdj5OMMbI962hU/wvwoxk+LWR9Ek9bVtyuuYScDN6eS0rUm6TxApFpw7CX1o4uJzcd4AyD3Q==",
+      "tarball_sha256": "93d4cb6ec7569b29c978ae9d778b8877d192f8a8d3c1cfb66f3698c873076342",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "inline-style-parser",
+        "version": "0.1.1",
+        "source_name": "inline-style-parser",
+        "source_version": "0.1.1",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/remarkablemark/inline-style-parser/f9a2d42e2e519b0453cfebbe18b463610ef1a7e5/package.json",
+        "sha256": "0e663de7efede3909e0aceee2513aad44b7c211c41711493f694c70eb57244db",
+        "matches": true
+      },
+      "binding": "exact npm gitHead README (identical to published README) explicitly identifies original reworkcss/css v2.2.4/LICENSE; retained original attribution",
+      "status": "covered",
+      "notice_path": "licenses/395c95f20598da65-MIT.txt",
+      "notice_sha256": "395c95f20598da653ff1eb1cb9d74947c7fac689697147f1d192fd0242a0e635"
+    },
+    {
+      "name": "format",
+      "version": "0.2.2",
+      "repository": {
+        "url": "git://github.com/samsonjs/format.git",
+        "type": "git"
+      },
+      "gitHead": "4f898096759776b7c84fa7a25b13c923dadfe46e",
+      "metadata_url": "https://registry.npmjs.org/format/0.2.2",
+      "metadata_sha256": "d9fa5ffa9d3603136450c7d95855166c9a773f0e5139e25248c20704ec587f48",
+      "license": [
+        {
+          "type": "MIT",
+          "url": "http://sjs.mit-license.org"
+        }
+      ],
+      "tarball_url": "https://registry.npmjs.org/format/-/format-0.2.2.tgz",
+      "tarball_integrity": "sha512-wzsgA6WOq+09wrU1tsJ09udeR/YZRaeArL9e1wPbFg3GG2yDnC2ldKpxs4xunpFF9DgqCqOIra3bc1HWrJ37Ww==",
+      "tarball_sha256": "e3ff125b0cd4f74c3b03b5399d55f1c94d92ffeb706d7483c5ec437c2dc16076",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "format",
+        "version": "0.2.2",
+        "source_name": "format",
+        "source_version": "0.2.2",
+        "source_license": null,
+        "url": "https://raw.githubusercontent.com/samsonjs/format/4f898096759776b7c84fa7a25b13c923dadfe46e/package.json",
+        "sha256": "0754698e3180d26da07fa0ca1fbfce331c0e1652db512aee35b443204bdec553",
+        "matches": true
+      },
+      "status": "unresolved",
+      "reason": "Exact 0.2.2 gitHead has no license file; published README preserves Copyright 2010 - 2014 Sami Samhuri, source format.js preserves 2010 - 2013. Historical sjs.mit-license.org now renders Copyright 2026; retained as evidence only, not substituted as original fixed-release text."
+    },
+    {
+      "name": "remark-math",
+      "version": "5.1.1",
+      "repository": {
+        "url": "git+https://github.com/remarkjs/remark-math.git#main",
+        "type": "git"
+      },
+      "gitHead": "dc2d10c2b3165311ab3f568f58742246f9c2a654",
+      "metadata_url": "https://registry.npmjs.org/remark-math/5.1.1",
+      "metadata_sha256": "a32c4406aeb61fc3d0ef28f2d0e758a1a0a575f495ade787e105577f7fc4bd09",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/remark-math/-/remark-math-5.1.1.tgz",
+      "tarball_integrity": "sha512-cE5T2R/xLVtfFI4cCePtiRn+e6jKMtFDR3P8V3qpv8wpKjwvHoBA4eJzvX+nVrnlNy0911bdGmuspCSwetfYHw==",
+      "tarball_sha256": "e5462707b2d873348b34bf55dbdf3b21067416e6f0846b25911c79845482a2ee",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "remark-math",
+        "version": "5.1.1",
+        "source_name": "remark-math",
+        "source_version": "5.1.1",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/remarkjs/remark-math/dc2d10c2b3165311ab3f568f58742246f9c2a654/packages/remark-math/package.json",
+        "sha256": "f15b93e855f94793360b1821a133b5cb221b2ad01f0ed8509e8f2957b8f4b009",
+        "matches": true
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "status": "covered",
+      "notice_path": "licenses/cb992262f361a535-MIT.txt",
+      "notice_sha256": "cb992262f361a5359e6771c28740d33c7041e15332ae8537fae40538992591a9"
+    },
+    {
+      "name": "rehype-katex",
+      "version": "6.0.3",
+      "repository": {
+        "url": "git+https://github.com/remarkjs/remark-math.git#main",
+        "type": "git"
+      },
+      "gitHead": "e18d024ce76f90bd6b89366091aa2a5dda771864",
+      "metadata_url": "https://registry.npmjs.org/rehype-katex/6.0.3",
+      "metadata_sha256": "fb8a56834d2c40695a504aae018cc131372db5c9c0dfb2ec6bee0e8bcd5b5e9c",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/rehype-katex/-/rehype-katex-6.0.3.tgz",
+      "tarball_integrity": "sha512-ByZlRwRUcWegNbF70CVRm2h/7xy7jQ3R9LaY4VVSvjnoVWwWVhNL60DiZsBpC5tSzYQOCvDbzncIpIjPZWodZA==",
+      "tarball_sha256": "8a27acc337af454ee75b505faf58fd98aac515c6f0de4364e97e877e2a9b7bf6",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "rehype-katex",
+        "version": "6.0.3",
+        "source_name": "rehype-katex",
+        "source_version": "6.0.3",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/remarkjs/remark-math/e18d024ce76f90bd6b89366091aa2a5dda771864/packages/rehype-katex/package.json",
+        "sha256": "12d40f015d536028d7f649496491e3d7e0fd22123b13754067dfdde4f6dc3610",
+        "matches": true
+      },
+      "binding": "exact published npm-version gitHead and repository; same-revision package MIT declaration and repository root MIT license",
+      "status": "covered",
+      "notice_path": "licenses/cb992262f361a535-MIT.txt",
+      "notice_sha256": "cb992262f361a5359e6771c28740d33c7041e15332ae8537fae40538992591a9"
+    },
+    {
+      "name": "punycode.js",
+      "version": "2.3.1",
+      "repository": {
+        "url": "git+https://github.com/mathiasbynens/punycode.js.git",
+        "type": "git"
+      },
+      "gitHead": "9e1b2cda98d215d3a73fcbfe93c62e021f4ba768",
+      "metadata_url": "https://registry.npmjs.org/punycode.js/2.3.1",
+      "metadata_sha256": "5f852f35e0c99628abfd4d62d87a8a7eac065a60157a7ec8f2fa9dee87870db5",
+      "license": "MIT",
+      "tarball_url": "https://registry.npmjs.org/punycode.js/-/punycode.js-2.3.1.tgz",
+      "tarball_integrity": "sha512-uxFIHU0YlHYhDQtV4R9J6a52SLx28BCjT+4ieh7IGbgwVJWO+km431c4yRlREUAsAmt/uMjQUyQHNEPf0M39CA==",
+      "tarball_sha256": "8768d89aa6359164220014ba575e1464e3ddff11bedff1cc268e39a21f7324a8",
+      "installed_metadata_equals_published": true,
+      "source_package": {
+        "name": "punycode.js",
+        "version": "2.3.1",
+        "source_name": "punycode",
+        "source_version": "2.3.1",
+        "source_license": "MIT",
+        "url": "https://raw.githubusercontent.com/mathiasbynens/punycode.js/9e1b2cda98d215d3a73fcbfe93c62e021f4ba768/package.json",
+        "sha256": "e025033bd11110af671fb8eb62f0db8895073ccdca70b596aa94a27eb5bf9acb",
+        "matches": false
+      },
+      "binding": "original installed LICENSE-MIT.txt equals integrity-verified exact npm tar license and npm-gitHead source license; collector overlooked filename",
+      "status": "covered",
+      "notice_path": "licenses/483acb265f182907-MIT.txt",
+      "notice_sha256": "483acb265f182907d1caf6cff9c16c96f31325ed23792832cc5d8b12d5f88c8a"
+    }
+  ]
+}

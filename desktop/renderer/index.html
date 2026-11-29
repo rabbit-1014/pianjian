@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'none'; object-src 'none'; frame-src 'none'; form-action 'none'">
+  <title>视频助手</title>
+  <link rel="stylesheet" href="../build/claude-pet/src/styles.css">
+  <link rel="stylesheet" href="video.css">
+</head>
+<body data-view="pet">
+  <main id="pet-view" aria-label="视频助手桌宠">
+    <div id="pet-container">
+      <div id="character-area" role="button" tabindex="0" aria-label="视频助手，点击显示操作，拖动移动位置">
+        <span id="emoji" class="state-idle" aria-hidden="true">🐱</span>
+      </div>
+      <section id="activity-card" aria-labelledby="status-text" hidden>
+        <div class="activity-heading">
+          <span id="activity-indicator" aria-hidden="true"></span>
+          <p id="status-text" role="status">准备好了</p>
+          <button id="hide-activity" class="icon-button" type="button" aria-label="收起任务操作" aria-expanded="true" aria-controls="activity-body" title="收起">−</button>
+        </div>
+        <div id="activity-body">
+        <p id="activity-detail"></p>
+        <div id="activity-actions">
+          <button id="open-result-button" class="card-primary" type="button" hidden>打开成果</button>
+          <button id="refresh-button" class="card-button" type="button" hidden>刷新状态</button>
+          <button id="connect-button" class="card-button" type="button" hidden>重新连接</button>
+          <button id="cancel-button" class="card-button" type="button" hidden>取消</button>
+          <button id="activity-platform" class="card-button" type="button" hidden>打开工作台</button>
+        </div>
+        </div>
+      </section>
+      <aside id="result-preview" hidden></aside>
+      <nav id="pet-toolbar" aria-label="桌宠操作">
+        <button id="pet-task-button" type="button" title="新建任务"><span aria-hidden="true">＋</span> 新建</button>
+        <button id="pet-platform" type="button" aria-label="打开视频工作台" title="打开工作台" hidden>↗</button>
+      </nav>
+    </div>
+  </main>
+  <main id="panel-view" aria-label="新建视频任务" hidden>
+    <header class="panel-header drag-region" hidden>
+      <div class="panel-brand"><span id="panel-character" aria-hidden="true">🐱</span><h1>新建任务</h1></div>
+      <button id="hide-panel" class="icon-button" type="button" aria-label="收起输入窗" title="收起，后台任务会继续">×</button>
+    </header>
+    <div id="composer-content">
+      <div id="connection-bar" class="connection-bar" hidden>
+        <span id="connection-label" role="status">正在连接本机服务</span>
+        <button id="composer-connect" class="text-button" type="button">连接</button>
+      </div>
+      <p id="error-message" class="error-message" role="alert" hidden></p>
+      <form id="task-form" novalidate>
+        <div class="composer-row"><textarea id="task-input" rows="2" aria-label="视频链接和要求" placeholder="粘贴 B 站视频链接，写下要求"></textarea><button id="start-button" type="submit" aria-label="发送">↑</button><button id="compact-close" class="icon-button" type="button" aria-label="收起">×</button></div>
+      </form>
+      <section id="composer-blocked" hidden>
+        <p>已有任务在处理。</p>
+        <button id="return-to-pet" class="primary-button" type="button">查看当前任务</button>
+      </section>
+    </div>
+    <footer class="panel-footer" hidden><button id="open-platform" class="text-button" type="button">打开工作台</button></footer>
+  </main>
+  <script type="module" src="video.js"></script>
+</body>
+</html>

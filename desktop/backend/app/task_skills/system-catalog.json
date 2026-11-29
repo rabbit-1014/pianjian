@@ -1,0 +1,52 @@
+{
+  "tutor": {
+    "description": "练习、提示、诊断误解并引导学习者自己推理。只问一个事实或概念释义时不用。",
+    "references": [
+      "references/pedagogy.md",
+      "references/obstacles.md"
+    ]
+  },
+  "think-woop": {
+    "description": "把学习或行动愿望变成可尝试的计划，尤其是识别自己的障碍并写出如果—那么行动。",
+    "references": [
+      "references/TEMPLATE.md"
+    ]
+  },
+  "think-argument-mapping": {
+    "description": "拆解一个主张的前提、中间推论、反对论据和缺证据的联系。",
+    "references": [
+      "references/TEMPLATE.md"
+    ]
+  },
+  "think-decision-option-review": {
+    "description": "依明确标准比较多个可行选项，说明取舍和推荐条件。",
+    "references": [
+      "references/TEMPLATE.md"
+    ]
+  },
+  "foundation-prioritized-action-plan": {
+    "description": "把较复杂的工作情境和已有证据变成有先后顺序、关键约束和验证信号的行动计划。",
+    "references": [
+      "references/TEMPLATE.md",
+      "references/frameworks.md"
+    ]
+  },
+  "brief-to-script": {
+    "description": "把已定主题、要点或大纲按一般口播、分享、演讲或旁白的稿式写出来。用户特意要求从视频挑一幕、一个反差或具体素材来重构讲法时，考虑内容侧 human-writing。",
+    "references": []
+  },
+  "visual-explainer": {
+    "description": "用一张有来源依据的简明流程、关系或机制图帮助读者理解，不适用于独立网页、动画或视频。",
+    "references": [
+      "references/diagrams.md"
+    ]
+  },
+  "research-synthesis": {
+    "description": "把几份相关材料的观点、证据与分歧整合成有组织的成果，按用户需要形成跨来源综合。",
+    "references": []
+  },
+  "case-hardening": {
+    "description": "通过对话演练、不同立场的追问与有针对性的反馈推动用户实战任务。",
+    "references": []
+  }
+}

@@ -1,0 +1,182 @@
+
+.vaa-app {
+ --vaa-ink:#202631; --vaa-muted:#5d6673; --vaa-line:#e2e6ed; --vaa-surface:#fff; --vaa-sidebar:#f6f7f9; --vaa-canvas:#f1f3f6; --vaa-blue:#3155d9; --vaa-blue-dark:#2444b9;
+ box-sizing:border-box; width:100%; height:100dvh; overflow:hidden; color:var(--vaa-ink); background:var(--vaa-surface); font:14px/1.55 "Segoe UI Variable Text","Segoe UI","Microsoft YaHei UI",sans-serif;
+}
+.vaa-app *, .vaa-app *::before, .vaa-app *::after {box-sizing:inherit}
+.vaa-app [hidden] {display:none!important}
+.vaa-app ::selection {background:#dce3ff;color:#202631}
+.vaa-app :where(input,textarea) {caret-color:var(--vaa-blue)}
+.vaa-app :where(button,input,textarea,select,summary,a):focus-visible {outline:2px solid var(--vaa-blue);outline-offset:3px}
+.vaa-app :where(button,input,textarea,select) {font:inherit}
+.vaa-app :where(button,a,input,textarea,select) {touch-action:manipulation}
+.vaa-app a {color:var(--vaa-blue);text-underline-offset:3px}
+.vaa-app .vaa-topbar {height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;border-bottom:1px solid var(--vaa-line);background:var(--vaa-surface)}
+.vaa-app .vaa-brand-row {display:flex;gap:12px;align-items:center}
+.vaa-app .vaa-brand {margin:0;font-size:18px;font-weight:650;letter-spacing:-.02em}
+.vaa-app .vaa-layout {display:grid;grid-template-columns:240px minmax(0,1fr);height:calc(100dvh - 64px)}
+.vaa-app .vaa-sidebar {min-width:0;overflow:auto;background:var(--vaa-sidebar);border-right:1px solid var(--vaa-line);padding:24px 12px}
+.vaa-app .vaa-nav-heading {display:flex;align-items:center;justify-content:space-between;margin:0 8px 20px}
+.vaa-app .vaa-nav-heading h2 {font-size:14px;font-weight:600;margin:0}
+.vaa-app .vaa-nav-toggle {display:none}
+.vaa-app .vaa-new-task {width:100%;margin-bottom:16px}
+.vaa-app .vaa-saved-search {display:block;margin-bottom:20px}
+.vaa-app .vaa-saved-search input {width:100%;min-width:0;min-height:38px;padding:8px 10px;border:1px solid var(--vaa-line);border-radius:8px;background:var(--vaa-surface);color:var(--vaa-ink);font-size:12px}
+.vaa-app input::placeholder,.vaa-app textarea::placeholder {color:var(--vaa-muted);opacity:1}
+.vaa-app .vaa-history-list {display:grid;gap:4px}
+.vaa-app .vaa-history-item {display:block;width:100%;min-width:0;padding:12px;border:1px solid transparent;border-radius:8px;background:transparent;text-align:left;color:inherit;cursor:pointer}
+.vaa-app .vaa-history-group {min-width:0}
+.vaa-app .vaa-history-revision {display:block;width:100%;min-width:0;padding:5px 12px 8px;text-align:left;color:var(--vaa-blue);font-size:12px;cursor:pointer;border-radius:6px;background:transparent}
+.vaa-app .vaa-history-revision:hover,.vaa-app .vaa-history-revision.is-selected {background:#e9edfc}
+.vaa-app .vaa-history-item:hover {background:#eceff4}
+.vaa-app .vaa-history-item.is-selected {border-color:#d0d9fb;background:#e9edfc}
+.vaa-app .vaa-history-title {display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:14px;font-weight:600;overflow-wrap:anywhere}
+.vaa-app .vaa-history-summary {display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin-top:6px;font-size:12px;color:var(--vaa-muted);overflow-wrap:anywhere}
+.vaa-app .vaa-history-meta {display:block;margin-top:8px;font-size:12px;line-height:1.5;color:var(--vaa-muted)}
+.vaa-app .vaa-history-meta.is-failed {color:#a13c35}
+.vaa-app .vaa-sidebar-empty {margin:0;padding:8px;color:var(--vaa-muted);font-size:13px}
+.vaa-app .vaa-main {min-width:0;overflow:auto;padding:32px 40px 64px;scrollbar-gutter:stable;background:var(--vaa-surface)}
+.vaa-app .vaa-main:has(> :is(.vaa-composer,.vaa-current-task,.vaa-empty)) {background:var(--vaa-canvas)}
+.vaa-app .vaa-main > * + * {margin-top:20px}
+.vaa-app .vaa-main > .vaa-message {max-width:720px;margin-inline:auto}
+.vaa-app .vaa-card {max-width:800px;margin-inline:auto;padding:24px 0;min-width:0}
+.vaa-app :is(.vaa-composer,.vaa-current-task,.vaa-empty) {
+ max-width:720px;padding:32px;border:1px solid var(--vaa-line);border-radius:14px;
+ background:var(--vaa-surface);box-shadow:0 4px 18px rgba(32,38,49,.04)
+}
+.vaa-app .vaa-composer-title {margin:0 0 24px;font-size:28px;line-height:1.35;font-weight:650}
+.vaa-app .vaa-composer form,.vaa-app .vaa-editor form {display:grid;gap:24px}
+.vaa-app .vaa-form-section {display:grid;gap:16px;min-width:0}
+.vaa-app .vaa-field {display:grid;gap:8px;font-weight:600;min-width:0}
+.vaa-app .vaa-field :where(input,textarea,select) {width:100%;min-width:0;padding:10px 12px;border:1px solid #c5cbd5;border-radius:8px;background:var(--vaa-surface);color:var(--vaa-ink);font-weight:400}
+.vaa-app .vaa-field textarea {min-height:108px;resize:vertical;line-height:1.7}
+.vaa-app .vaa-choice-row {display:flex;flex-wrap:wrap;gap:12px 20px;margin:0;padding:0;border:0;min-width:0}
+.vaa-app .vaa-choice-row legend {margin-bottom:8px;font-size:13px;font-weight:600}
+.vaa-app .vaa-choice-row label,.vaa-app .vaa-consent,.vaa-app .vaa-consent > label {display:flex;gap:8px;align-items:flex-start;font-size:13px;font-weight:400}
+.vaa-app :where(.vaa-choice-row input,.vaa-consent input) {flex:0 0 auto;width:16px;height:16px;margin:3px 0 0;accent-color:var(--vaa-blue)}
+.vaa-app div.vaa-consent {display:grid;gap:12px}
+.vaa-app .vaa-consent {padding:12px;border:1px solid var(--vaa-line);border-radius:8px;background:var(--vaa-sidebar)}
+.vaa-app .vaa-optional {font-size:13px;color:var(--vaa-muted)}
+.vaa-app details > summary {cursor:pointer}
+.vaa-app .vaa-optional[open] > summary {margin-bottom:12px}
+.vaa-app .vaa-hint {margin:0;color:var(--vaa-muted);font-size:12px;line-height:1.7;overflow-wrap:anywhere}
+.vaa-app .vaa-hint p {white-space:pre-wrap}
+.vaa-app .vaa-submit-row {display:flex;align-items:center;gap:16px}
+.vaa-app .vaa-submit-row > button {flex:0 0 auto}
+.vaa-app .vaa-submit-notice {margin:0;max-width:440px;color:var(--vaa-muted);font-size:12px;line-height:1.7}
+.vaa-app :where(.vaa-primary,.vaa-secondary) {display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:38px;padding:8px 12px;border:1px solid transparent;border-radius:8px;font-size:14px;line-height:1.4;font-weight:500;cursor:pointer;text-decoration:none;transition:background-color 150ms ease,color 150ms ease;max-width:100%}
+.vaa-app .vaa-primary {background:var(--vaa-blue);color:#fff}
+.vaa-app .vaa-primary:hover:not(:disabled) {background:var(--vaa-blue-dark)}
+.vaa-app .vaa-secondary {background:var(--vaa-surface);color:var(--vaa-ink);border-color:var(--vaa-line)}
+.vaa-app .vaa-secondary:hover:not(:disabled) {background:var(--vaa-sidebar);border-color:#c5cbd5}
+.vaa-app :where(.vaa-primary,.vaa-secondary):active:not(:disabled) {filter:brightness(.95)}
+.vaa-app :where(button,input,textarea,select):disabled {opacity:.55;cursor:not-allowed}
+.vaa-app .vaa-secondary[aria-pressed="true"] {background:#e9edfc;border-color:#d0d9fb;color:#2444b9}
+.vaa-app .vaa-actions,.vaa-app .vaa-result-actions {display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.vaa-app .vaa-message {padding:12px 16px;border:1px solid var(--vaa-line);border-radius:8px;font-size:13px;overflow-wrap:anywhere}
+.vaa-app .vaa-message.is-error {color:#8c2e2b;background:#fff3f2;border-color:#f0c9c5}
+.vaa-app .vaa-message.is-warning {color:#735011;background:#fff9eb;border-color:#ebd9ab}
+.vaa-app .vaa-current-task {display:grid;align-content:start;gap:16px}
+.vaa-app .vaa-current-task h2 {margin:0;font-size:24px;font-weight:650;line-height:1.4}
+.vaa-app .vaa-current-task.has-error h2 {color:#8c2e2b}
+.vaa-app .vaa-task-request {margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:16px;line-height:1.8}
+.vaa-app .vaa-task-explanation {margin:0;font-size:14px;line-height:1.8}
+.vaa-app .vaa-progress {height:4px;overflow:hidden;max-width:520px;background:#e4e8f4;border-radius:4px}
+.vaa-app .vaa-progress span {display:block;height:100%;width:30%;background:var(--vaa-blue);animation:vaa-progress 2s ease-in-out infinite}
+@keyframes vaa-progress {from {transform:translateX(-110%)} to {transform:translateX(440%)}}
+.vaa-app .vaa-result {min-width:0;max-width:1440px;margin-inline:auto}
+.vaa-app .vaa-result-head {display:flex;flex-direction:column;gap:20px;padding-bottom:20px;border-bottom:1px solid var(--vaa-line);margin-bottom:20px}
+.vaa-app .vaa-result-head h2 {display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;margin:0;font-size:28px;line-height:1.4;font-weight:650;overflow-wrap:anywhere}
+.vaa-app .vaa-document-meta {margin:8px 0 0;color:var(--vaa-muted);font-size:12px;font-variant-numeric:tabular-nums}
+.vaa-app .vaa-result-head .vaa-hint {margin:8px 0 0}
+.vaa-app .vaa-version-picker select {height:38px;max-width:230px;border:1px solid var(--vaa-line);border-radius:8px;padding:0 10px;color:var(--vaa-ink);background:var(--vaa-surface)}
+.vaa-app .vaa-result > :where(.vaa-message,.vaa-hint,details) {margin-bottom:16px}
+.vaa-app .vaa-reading-workspace {display:grid;grid-template-columns:minmax(0,1fr);align-items:start;gap:32px;margin-top:28px}
+.vaa-app .vaa-reading-workspace.is-aux-open {grid-template-columns:minmax(0,1fr) minmax(320px,360px)}
+.vaa-app .vaa-reading-column {min-width:0;max-width:800px;width:100%;margin-inline:auto}
+.vaa-app .vaa-auxiliary {position:sticky;top:0;min-width:0;max-height:calc(100dvh - 128px);overflow:auto;border:1px solid var(--vaa-line);border-radius:8px;background:var(--vaa-surface)}
+.vaa-app .vaa-aux-header {display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px;border-bottom:1px solid var(--vaa-line)}
+.vaa-app .vaa-editor {padding:20px 16px}
+.vaa-app .vaa-editor form {gap:20px}
+.vaa-app .vaa-conversation {height:calc(100dvh - 205px);min-height:360px;min-width:0;background:var(--vaa-surface);overflow:hidden}
+.vaa-app .vaa-chat-view {border-left:0}
+.vaa-app .vaa-chat-controls {font-size:12px;line-height:1.6;color:var(--vaa-muted)}
+.vaa-app .vaa-chat-controls > * {margin-bottom:8px}
+.vaa-app .vaa-document-editor {display:flex;flex-direction:column;gap:16px;min-width:0}
+.vaa-app .vaa-editor-toolbar {display:flex;align-items:center;justify-content:space-between;gap:16px}
+.vaa-app .vaa-editor-toolbar h3 {margin:0;font-size:16px;font-weight:600}
+.vaa-app .vaa-document-input {display:block;width:100%;min-height:60dvh;padding:20px;border:1px solid var(--vaa-line);border-radius:8px;background:var(--vaa-surface);color:var(--vaa-ink);font-family:inherit;font-size:15px;line-height:1.85;resize:vertical;tab-size:2}
+.vaa-app .vaa-document-input:focus-visible {outline:2px solid var(--vaa-blue);outline-offset:2px}
+.vaa-app .vaa-chat-error {color:#8c2e2b}
+.vaa-app .vaa-chat-open {color:var(--vaa-blue);font-size:12px;text-decoration:underline;text-underline-offset:3px}
+.vaa-app .vaa-conversation .markdown-body {font-size:14px;line-height:1.7;overflow-wrap:anywhere}
+.vaa-app .vaa-purpose-reader {min-width:0;overflow-wrap:anywhere}
+.vaa-app .vaa-purpose-reader .markdown-body {color:var(--vaa-ink);background:var(--vaa-surface);font-family:inherit;font-size:16px;line-height:1.85}
+.vaa-app .vaa-purpose-reader .markdown-body h1 {font-size:28px;line-height:1.4}
+.vaa-app .vaa-purpose-reader .markdown-body h2 {font-size:20px;line-height:1.5}
+.vaa-app .vaa-purpose-reader .markdown-body h3 {font-size:17px;line-height:1.5}
+.vaa-app .vaa-purpose-reader .markdown-body :where(h1,h2,h3) {margin-top:1.8em;margin-bottom:.7em;color:var(--vaa-ink)}
+.vaa-app .vaa-purpose-reader .markdown-body :where(p,ul,ol,blockquote) {margin-bottom:1em}
+.vaa-app .vaa-purpose-reader :where(pre) {max-width:100%;overflow:auto;white-space:pre}
+.vaa-app .vaa-purpose-reader :where(table) {display:block;width:max-content;max-width:100%;overflow:auto;border-collapse:collapse}
+.vaa-app .vaa-purpose-reader :where(th,td) {padding:8px 12px;border:1px solid var(--vaa-line);text-align:left;vertical-align:top}
+.vaa-app .vaa-purpose-reader :where(img,video,iframe) {max-width:100%;height:auto}
+.vaa-app .vaa-empty h2 {margin:0;font-size:24px;font-weight:650}
+.vaa-app .vaa-source-options {display:grid;gap:8px;max-height:280px;overflow:auto;padding:3px}
+.vaa-app .vaa-source-option {display:grid;gap:4px;width:100%;min-width:0;padding:12px;text-align:left;color:inherit;background:var(--vaa-surface);border:1px solid var(--vaa-line);border-radius:8px;overflow-wrap:anywhere;cursor:pointer}
+.vaa-app .vaa-source-option span {color:var(--vaa-muted);font-size:12px}
+.vaa-app .vaa-source-option:hover {background:var(--vaa-sidebar)}
+.vaa-app .vaa-source-option.is-selected {border-color:var(--vaa-blue);background:#edf0fc}
+.vaa-app .vaa-source-selected {margin-top:12px;padding:12px;border:1px solid var(--vaa-line);border-radius:8px;overflow-wrap:anywhere}
+.vaa-app .vaa-source-selected p {margin:6px 0}
+.vaa-app .vaa-reference {margin-top:32px;border-top:1px solid var(--vaa-line);padding-top:20px}
+.vaa-app .vaa-reference > summary {font-size:14px;font-weight:600}
+.vaa-app .vaa-reference > .vaa-hint {margin:12px 0}
+.vaa-app .vaa-reference-search {display:grid;grid-template-columns:max-content minmax(0,1fr);align-items:center;gap:12px;margin:16px 0}
+.vaa-app .vaa-reference-modes {display:flex;justify-self:start;gap:2px;padding:3px;border:1px solid var(--vaa-line);border-radius:10px;background:var(--vaa-sidebar)}
+.vaa-app .vaa-reference-modes label {position:relative;cursor:pointer}
+.vaa-app .vaa-reference-modes input {position:absolute;inset-inline-start:0;inline-size:1px;block-size:1px;margin:0;opacity:0}
+.vaa-app .vaa-reference-modes span {display:flex;align-items:center;justify-content:center;min-height:34px;padding:4px 12px;border:1px solid transparent;border-radius:7px;color:var(--vaa-muted);white-space:nowrap}
+.vaa-app .vaa-reference-modes label:hover span {color:var(--vaa-ink)}
+.vaa-app .vaa-reference-modes input:checked + span {background:var(--vaa-surface);border-color:var(--vaa-line);color:var(--vaa-blue-dark);font-weight:600}
+.vaa-app .vaa-reference-modes input:focus-visible + span {outline:2px solid var(--vaa-blue);outline-offset:1px}
+.vaa-app .vaa-reference-passage,.vaa-app .vaa-reference-transcript {padding:0;margin:16px 0;list-style:none;border:1px solid var(--vaa-line);border-radius:8px;overflow:hidden}
+.vaa-app .vaa-reference-row {padding:12px 16px;border-bottom:1px solid var(--vaa-line);overflow-wrap:anywhere}
+.vaa-app .vaa-reference-row:last-child {border-bottom:0}
+.vaa-app .vaa-reference-row.is-match {background:#edf0fc}
+.vaa-app .vaa-reference-time {display:flex;flex-wrap:wrap;align-items:center;gap:12px;color:var(--vaa-muted);font-size:12px;font-variant-numeric:tabular-nums}
+.vaa-app .vaa-reference-row p {margin:8px 0 0;white-space:pre-wrap;font-size:14px;line-height:1.8}
+.vaa-app .vaa-reference-all {margin-top:16px}
+.vaa-app .vaa-reference-transcript {max-height:480px;overflow:auto}
+.vaa-app .vaa-backdrop,.vaa-app .vaa-aux-backdrop {position:fixed;inset:0;background:rgba(32,38,49,.24);z-index:30}
+@media (max-width:1099px) {
+ .vaa-app .vaa-reading-workspace.is-aux-open {grid-template-columns:minmax(0,1fr)}
+ .vaa-app .vaa-auxiliary {position:fixed;top:16px;right:16px;bottom:16px;width:min(440px,calc(100vw - 32px));max-height:none;z-index:40;box-shadow:0 12px 36px rgba(32,38,49,.18)}
+ .vaa-app .vaa-conversation {height:calc(100dvh - 110px)}
+}
+@media (max-width:999px) {
+ .vaa-app .vaa-layout {grid-template-columns:minmax(0,1fr)}
+ .vaa-app .vaa-nav-toggle {display:inline-flex}
+ .vaa-app .vaa-sidebar {display:none;position:fixed;top:0;left:0;bottom:0;width:min(300px,calc(100vw - 48px));z-index:40;border:0;box-shadow:0 12px 36px rgba(32,38,49,.18)}
+ .vaa-app .vaa-sidebar.is-open {display:block}
+ .vaa-app .vaa-main {padding:28px 28px 48px}
+}
+@media (max-width:599px) {
+ .vaa-app .vaa-topbar {padding:0 16px}
+ .vaa-app .vaa-main {padding:24px 16px 40px}
+ .vaa-app :is(.vaa-composer,.vaa-current-task,.vaa-empty) {padding:20px;border-radius:12px}
+ .vaa-app .vaa-submit-row {align-items:flex-start;flex-direction:column;gap:12px}
+ .vaa-app .vaa-reference-search {grid-template-columns:minmax(0,1fr)}
+ .vaa-app .vaa-result-head h2 {font-size:28px}
+ .vaa-app .vaa-version-picker select {max-width:180px}
+}
+@media (prefers-reduced-motion:reduce) {
+ .vaa-app *, .vaa-app *::before, .vaa-app *::after {animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+/* Expanded conversation stays in the auxiliary area; the document remains mounted. */
+.vaa-app .vaa-reading-workspace.is-expanded {grid-template-columns:minmax(280px,1fr) minmax(360px,1fr)}
+.vaa-app .vaa-reading-column {max-width:720px}
+@media (max-width:1099px) {
+ .vaa-app .vaa-reading-workspace.is-expanded {grid-template-columns:minmax(0,1fr)}
+ .vaa-app .vaa-auxiliary {border:0}
+}
